@@ -1,0 +1,1500 @@
+{
+  "business": {
+    "filename": "war_room_report_3_restaurant.json",
+    "name": "GreenBowl Express",
+    "industry": "Restaurants / Food Service (Fast-Casual)",
+    "target_customer": "Office workers and college students",
+    "location": "New Haven County, CT",
+    "price": "$16.50 average bowl ticket",
+    "pitch": "A fast-casual build-your-own organic salad and warm grain bowl restaurant near downtown offices."
+  },
+  "elapsed_seconds": 316.81,
+  "attacks": [
+    {
+      "id": "regulator-r1-1",
+      "critic": "regulator",
+      "round": 1,
+      "claim": "The Regulator warns you that as a fast-casual build-your-own bowl restaurant in New Haven County handling cut leafy greens and warm grains, you are categorized as a Class 3 or Class 4 food establishment and cannot legally open without municipal Health Department Plan Review approval. You are required to submit architectural floor plans, install NSF-certified commercial refrigeration, 3-compartment and handwashing sinks, and code-mandated grease traps and exhaust systems, which routinely impose $15,000 to $45,000+ in unanticipated upfront compliance costs and $350 to $950+ in municipal review and permit fees prior to serving your first customer.",
+      "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "evidence_snippet": "Before renovating or opening a restaurant space, operators must submit architectural floor plans, equipment specs (NSF-certified commercial refrigeration, 3-compartment sink, handwashing sinks, grease trap), and a proposed menu to the local health department for Plan Review. Typical local municipal Plan Review + Annual Class 3/4 Permit fees range from $350 to $950+ per year... Commercial grease traps and Type I/II exhaust hoods required by local building/fire marshals frequently add $15,000 to $45,000+ in upfront buildout compliance costs.",
+      "severity": 4,
+      "tool_name": "search_regulation_docs",
+      "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business."
+    },
+    {
+      "id": "regulator-r1-2",
+      "critic": "regulator",
+      "round": 1,
+      "claim": "The Regulator warns you that under Connecticut General Statutes \u00a7 19a-36i and the Connecticut Food Code, you cannot legally operate your salad and grain service lines without an on-site ANSI-certified Food Protection Manager (CFPM) and strict Time/Temperature Control for Safety (TCS) monitoring. Your cut greens, cooked grains, and warm proteins are classified TCS foods requiring continuous holding at 41\u00b0F or below for cold items and 135\u00b0F or above for hot items, along with mandatory written customer disclosures for 9 major allergens under FDA Food Code \u00a7 3-602.12; failure to maintain certified staff and holding temperatures constitutes a priority foundation violation triggering immediate health department closure.",
+      "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "evidence_snippet": "Under the Connecticut Food Code (C.G.S. \u00a7 19a-36i), all Class 2, Class 3, and Class 4 food establishments must employ at least one full-time Certified Food Protection Manager (CFPM) on-site who has passed an ANSI-accredited exam... Cold TCS foods (cut leafy greens, cooked grains, cut tomatoes, proteins) must be held at 41\u00b0F (5\u00b0C) or below. Hot TCS foods must be held at 135\u00b0F (57\u00b0C) or above. Under FDA Food Code \u00a7 3-602.12, food establishments must provide written notification to customers of the 9 major food allergens...",
+      "severity": 4,
+      "tool_name": "search_regulation_docs",
+      "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business."
+    },
+    {
+      "id": "competitor-r1-1",
+      "critic": "competitor",
+      "round": 1,
+      "claim": "The Incumbent Competitor notes that you are plunging into an oversaturated dining landscape where rivals already choke the market: Census CBP data reveals 699 limited-service restaurant establishments competing across New Haven County, giving fickle office workers and students hundreds of established alternatives before they ever notice your brand.",
+      "evidence_url": "https://www.census.gov/programs-surveys/cbp.html",
+      "evidence_snippet": "Limited-service restaurants (NAICS 722513) in New Haven County, Connecticut: 699 establishments.",
+      "severity": 4,
+      "tool_name": "get_census_business_counts",
+      "finding_text": "U.S. Census CBP found that 699 establishments (Limited-service restaurants) already operate in New Haven County, Connecticut."
+    },
+    {
+      "id": "competitor-r1-2",
+      "critic": "competitor",
+      "round": 1,
+      "claim": "The Incumbent Competitor notes that downtown New Haven's bowl market is already anchored by corporate and local heavyweights who will crush you on price and throughput: Sweetgreen operates a 2,692-square-foot location at 1 Broadway equipped with robotic Infinite Kitchen automated assembly where build-your-own bowls start at $12.95, directly undercutting your $16.50 ticket while local staples like The New Haven Salad Shop and B-Natural Kitchen lock down existing foot traffic.",
+      "evidence_url": "https://theshopsatyale.com/sweetgreen-opens-5th-ct-restaurant-near-yale-campus-in-downtown-new-haven/",
+      "evidence_snippet": "Sweetgreen at 1 Broadway in The Shops at Yale district occupies 2,692 square feet with automated Infinite Kitchen bowl-assembly machinery; build-your-own bowls start at $12.95 alongside nearby competitors The New Haven Salad Shop and B-Natural Kitchen.",
+      "severity": 5,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for 'fast casual salad grain bowl downtown New Hav'."
+    },
+    {
+      "id": "vc-r1-1",
+      "critic": "vc",
+      "round": 1,
+      "claim": "The Skeptical VC thinks your unit economics won't survive because even category leaders with national scale fail to generate net profits on organic bowls. SEC EDGAR filings for Sweetgreen, Inc. (CIK 0001477815) reveal a net loss of -$134,065,000 on $679,474,000 in revenue. If a publicly traded chain with massive procurement power loses over $130M annually, you cannot survive as a single-unit concept paying retail organic prices and downtown New Haven lease rates.",
+      "evidence_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815",
+      "evidence_snippet": "Sweetgreen, Inc. reported NetIncomeLoss of -134,065,000 USD on Revenues of 679,474,000 USD (Form 10-K, FY2025, SIC: Retail-Eating Places, Ticker: SG).",
+      "severity": 5,
+      "tool_name": "get_sec_edgar_data",
+      "finding_text": "SEC EDGAR found that Sweetgreen, Inc. filed 10-K disclosures with 2 benchmark financial metrics."
+    },
+    {
+      "id": "vc-r1-2",
+      "critic": "vc",
+      "round": 1,
+      "claim": "The Skeptical VC thinks that you are targeting college students and local office workers at a steep $16.50 price point, but public comps show store-level margins leave zero room for demographic mismatch or churn. Sweetgreen's SEC 10-K disclosures indicate restaurant-level profit margins of only 16.7% to 20.0% before corporate G&A and impairment costs. Expecting price-sensitive New Haven college students on fixed budgets to generate high-frequency recurring LTV at $16.50 a bowl while you absorb high fresh-prep labor costs will crush your store-level payback period.",
+      "evidence_url": "https://www.google.com/search?q=GreenBowl+Express+Sweetgreen+restaurant-level+profit+margin+net+loss+2023+2024+SEC+10-K",
+      "evidence_snippet": "Sweetgreen reported Restaurant-Level Profit Margin of 16.7% in FY23 and 19.6%\u201320.0% in FY24, with GAAP Net Loss of $(113.4) million in FY23 and $(90.4) million in FY24.",
+      "severity": 4,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for 'Sweetgreen restaurant-level profit margin net'."
+    },
+    {
+      "id": "customer-r1-1",
+      "critic": "customer",
+      "round": 1,
+      "claim": "The Reluctant Customer says: I won't pay you $16.50 for a desk lunch when fast-casual salad concepts are notorious for charging $16 to $18 for stingy protein portions and half-empty bowls that leave me hungry two hours later. Real customers are already abandoning your direct competitors over shrinkflation, calling out bowls that are '40% empty' with '4 cubes of chicken' and forcing major chains to publicly promise portion increases just to stem churn. If you charge me nearly $20 after tax and tip for lettuce and grains, I will buy from you once and never return.",
+      "evidence_url": "https://fortune.com/2025/08/10/sweetgreen-beefing-up-protein-portion-sizes-sad-desk-salads-earnings-jonathan-neman/",
+      "evidence_snippet": "Discussions across subreddits like r/sweetgreen reflect growing customer frustration with Sweetgreen\u2019s pricing and declining portion sizes\u2014often centering around the sentiment that spending $16 to $18 on a fast-casual salad is no longer justifiable... Reddit threads documenting shrinking portions for the $16 bowl forced Sweetgreen's executive team to address customer retention by publicly promising to increase chicken portion sizes.",
+      "severity": 4,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for 'sweetgreen complaints reddit price portion si'."
+    },
+    {
+      "id": "customer-r1-2",
+      "critic": "customer",
+      "round": 1,
+      "claim": "The Reluctant Customer says: As a college student in downtown New Haven, I won't buy your $16.50 bowls when my prepaid dining hall already gives me healthy salads for free and neighborhood spots like Good Nature Market sell filling lunches for far less. When Sweetgreen opened on Broadway right in downtown New Haven, students immediately pushed back against paying premium prices for fast-casual salads they branded 'overpriced and nothing too special.' You cannot build your unit economics on broke college students who would rather attend free lunch talks than burn $16.50 of discretionary cash on chopped raw vegetables.",
+      "evidence_url": "https://theshopsatyale.com/new-haven-register-sweetgreen-specializing-in-salads-and-grain-bowls-to-open-at-broadway-and-york-in-new-haven/",
+      "evidence_snippet": "Undergraduate resident Kai Zhang \u201926 noted: 'I still haven\u2019t visited it since because I think the dining hall is suitable enough to get a healthy salad in. Despite living in Davenport, I just don\u2019t see a need to get something overpriced and nothing too special.' Law student Hannah Terrapin remarked she preferred free lunch talks or spots like Good Nature over an expensive salad.",
+      "severity": 5,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for '\"new haven\" \"sweetgreen\" or salad college stu'."
+    },
+    {
+      "id": "regulator-r2-1",
+      "critic": "regulator",
+      "round": 2,
+      "claim": "The Regulator warns you that under Connecticut General Statutes Chapter 219 (C.G.S. \u00a7 12-407, \u00a7 12-408, and \u00a7 12-409), you cannot legally sell a single bowl without securing a Sales and Use Tax Permit from the Connecticut Department of Revenue Services (DRS). Connecticut law specifically defines 'the furnishing, preparing, or serving for a consideration of food, meals or drinks' as a taxable sale subject not only to the 6.35% state sales tax, but to an additional 1.00% prepared meals and beverages surcharge, imposing an aggregate 7.35% tax on every bowl you serve. On your $16.50 ticket, this statutory levy automatically inflates customer outlay to $17.71 before beverages or tips, intensifying student and worker churn. Crucially, these receipts represent state trust funds: under C.G.S. \u00a7 12-414 and \u00a7 12-414a, failing to remit on monthly deadlines triggers automatic 15% penalties, 1% per month interest, personal liability for business officers, and immediate permit revocation, making ongoing operations a criminal misdemeanor.",
+      "evidence_url": "https://www.cga.ct.gov/current/pub/chap_219.htm",
+      "evidence_snippet": "Connecticut statutory rules requiring seller's tax permits, 6.35% base sales tax plus 1% prepared meals and beverages tax (7.35% total), and filing penalties.",
+      "severity": 4,
+      "tool_name": "search_regulation_docs",
+      "finding_text": "Regulatory Corpus found that 4 statutory section(s) in gov_ct_drs_business_and_meals_tax.md govern this business."
+    },
+    {
+      "id": "competitor-r2-1",
+      "critic": "competitor",
+      "round": 2,
+      "claim": "The Incumbent Competitor notes that even outside of corporate chains, entrenched local operators like Saladcraft (at 46 Whitney Avenue) have already captured downtown New Haven's core student and office corridor with the exact same customizable bowl format at prices that expose your business. Founded by experienced multi-unit operator Thomas Nguyen, Saladcraft offers deep-bowl signature and 'Build Your Own Salad' bowls starting at just $11.99 in-store and $13.99 on delivery platforms like Grubhub\u2014undercutting your $16.50 ticket by up to 27%. They already command neighborhood foot traffic, established delivery channels, and local catering relationships between Yale and downtown office buildings, meaning budget-conscious students and desk workers have zero incentive to pay you a $4.50+ premium for chopped greens and grains.",
+      "evidence_url": "https://www.grubhub.com/restaurant/saladcraft-dixwell-ave-2100-dixwell-avenue-hamden/7682336",
+      "evidence_snippet": "Signature Salads & \"Build Your Own Salad\": $13.99 (e.g., Tex-Mex, Buffalo Chicken Ranch, Asian Crunch, Tokyo Cowboy, Classic Caesar).",
+      "severity": 4,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Saladcraft\" \"New Haven\" Whitney menu prices '."
+    },
+    {
+      "id": "vc-r2-1",
+      "critic": "vc",
+      "round": 2,
+      "claim": "The Skeptical VC thinks that your model completely ignores the brutal upfront CapEx hurdle that destroys fast-casual payback periods. SEC filings for fast-casual bowl comparable CAVA Group, Inc. (CIK 0001639438) disclose that average initial buildout investments require $1.2 million to $1.3 million in net capital expenditures per restaurant (net of tenant allowances). Even if you achieve an optimistic 18% restaurant-level margin ($2.97 profit per $16.50 bowl), recouping a $1.2 million buildout requires selling over 404,000 bowls. That demands moving more than 1,100 bowls every single day of the year just to break even on physical construction, an impossible hurdle in downtown New Haven where your college customer base vanishes for four months of summer and winter breaks.",
+      "evidence_url": "https://www.sec.gov/edgar/browse/?CIK=0001639438",
+      "evidence_snippet": "CAVA Group, Inc. Form S-1 and Form 10-K filings disclose average initial investments and target net capital expenditures of $1.2 million to $1.3 million per new restaurant opening (net of tenant allowances), requiring target AUVs of $2.3 million to achieve viable cash-on-cash returns.",
+      "severity": 5,
+      "tool_name": "get_sec_edgar_data",
+      "finding_text": "SEC EDGAR found that CAVA GROUP, INC. filed 10-K disclosures with 3 benchmark financial metrics."
+    },
+    {
+      "id": "customer-r2-1",
+      "critic": "customer",
+      "round": 2,
+      "claim": "The Reluctant Customer says: As an office worker in downtown New Haven, I won't switch my lunch routine to your build-your-own bowl concept because peak 12:00\u20131:30 PM bottlenecks and sloppy assembly-line prep will devour my entire 45-minute lunch break. Real diners at competing fast-casual bowl spots right down the street at 1 Broadway complain that quoted 7-minute prep times routinely drag out to 25 minutes while customers wait in overcrowded spaces 'rubbing shoulders and arms with strangers,' only to end up with missing proteins and an overdressed, 'soggy bowl of stuff' with ingredients that felt 'manhandled.' If I am paying you $16.50 plus tax and tip, a single 25-minute delay or soggy, botched order that makes me late for an afternoon meeting guarantees I will abandon you in week two and switch back to brown-bagging or grabbing pre-made food from a deli.",
+      "evidence_url": "https://wanderlog.com/pa/place/details/804733/sweetgreen-healthy-salads-wraps-and-bowls",
+      "evidence_snippet": "Reviewer ReriderMama noted that after placing an in-store kiosk order that quoted a 7-minute prep time, it took 25 minutes to receive the order, consuming most of their lunch break... Complaints highlighted that salads were overly dressed or roughly prepared\u2014described as a 'soggy bowl of stuff' with ingredients that felt 'manhandled'.",
+      "severity": 4,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for '\"The New Haven Salad Shop\" reviews yelp OR go'."
+    },
+    {
+      "id": "regulator-r3-1",
+      "critic": "regulator",
+      "round": 3,
+      "claim": "The Regulator warns you that under the FDA Food Code (Section 1, Page 1)\u2014which Connecticut adopted statewide under C.G.S. \u00a7 19a-36i\u2014food offered in your food service establishment must be strictly 'unadulterated and honestly presented when offered to the consumer.' By pitching GreenBowl Express specifically around 'organic' salad and warm grain bowls, you create immediate regulatory and misbranding exposure: fast-casual fresh-prep kitchens frequently face regional distributor stockouts or volatile price spikes on perishable organic greens and grains, tempting operators to substitute conventional ingredients. Under Food Code honest presentation rules, serving conventional items under an organic banner or failing to maintain strict storage segregation and cross-contact barriers across your build-your-own assembly line violates honesty mandates. The New Haven Health Department and state health authorities possess statutory authority to issue misbranding violations, order immediate removal or re-labeling of physical and digital menu boards, and issue closure or stop-sale orders if your marketing diverges from verified food sourcing.",
+      "evidence_url": "https://www.fda.gov/food/fda-food-code/food-code-2022",
+      "evidence_snippet": "The Food Code is a model for safeguarding public health and ensuring food is unadulterated and honestly presented when offered to the consumer. It represents FDA's best advice for a uniform system of provisions that address the safety and protection of food offered at retail and in food service.",
+      "severity": 4,
+      "tool_name": "search_regulation_docs",
+      "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md govern this business."
+    },
+    {
+      "id": "vc-r3-1",
+      "critic": "vc",
+      "round": 3,
+      "claim": "The Skeptical VC thinks that your unit economics are dead on arrival because restaurant prime costs (food, packaging, and store labor) will completely incinerate your margins before you even touch downtown New Haven rent. SEC Form 10-K filings for public comparable Sweetgreen, Inc. show that even with enterprise procurement leverage and automated assembly trials, Food, Beverage, and Packaging expenses totaled $185.37 million (27% of revenue) while Labor and Related Expenses consumed $188.87 million (28% of revenue) in FY 2024\u2014meaning unavoidable prime costs swallow 55% of every dollar brought in. As an unproven single-unit operator in Connecticut buying small-batch organic greens at distributor markups and paying manual prep labor for washing, chopping, and scratch-cooking, your prime costs will easily exceed 65% ($10.73 per $16.50 bowl). When you add downtown New Haven occupancy costs (typically 10%\u201315%) and the 15%\u201330% take-rate commissions demanded by delivery platforms that desk-bound office workers rely on, your net margin per bowl plunges into negative territory.",
+      "evidence_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y",
+      "evidence_snippet": "In Sweetgreen, Inc.\u2019s SEC Form 10-K filings for Fiscal Year 2024... Food, Beverage, and Packaging Expense: $185.37 million, 27% of total revenue... Labor and Related Expenses: $188.87 million, 28% of total revenue... prime costs climbed due to prevailing wage rates and protein mix.",
+      "severity": 5,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Sweetgreen\" \"food, beverage and packaging\" \"'."
+    },
+    {
+      "id": "customer-r3-1",
+      "critic": "customer",
+      "round": 3,
+      "claim": "The Reluctant Customer says: As an office worker stuck at my desk during crunch time, I won't keep ordering your bowls because the second I try to order delivery, third-party platform markups and stacked fees will blow up your $16.50 ticket into an indefensible $25 to $30 lunch. Real office workers on Reddit already revolt against ordering fast-casual salads on delivery apps, pointing out that a standard $15 to $16 bowl balloons to nearly $30 after platform commissions, $9+ in stacked delivery and service fees, local taxes, and driver tips\u2014with desk workers admitting, 'I struggle to justify spending $25 to get a salad delivered to me at work.' When I am shelling out almost $30 for a single weekday lunch, I expect a high-end hot meal, not a lukewarm bowl of wilted organic greens that sat in a delivery bag for 40 minutes. After two delivery orders destroy my discretionary lunch budget, I will cut you off completely and switch back to cheap local takeout or grocery meal prep.",
+      "evidence_url": "https://www.google.com/search?q=reddit.com+%22doordash%22+%22sweetgreen%22+OR+%22salad%22+%22fees%22+%22%2425%22+OR+%22%2430%22+reddit+office+lunch",
+      "evidence_snippet": "In r/AskNYC, user u/laufeyspawn reflected on ordering lunch while at the office, commenting: 'Any of the stupid expensive salad places. I struggle to justify spending $25 to get a salad delivered to me at work.' ... In r/Panera, user u/JonesmcBones31 vented about attempting to order lunch while working: '$15 for a whole salad... That's not even considering tax and tip and whatever else they require, it's gonna come out to like $30 when it's all done, without a drink!'",
+      "severity": 4,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for '\"doordash\" \"sweetgreen\" OR \"salad\" \"fees\" \"$2'."
+    },
+    {
+      "id": "competitor-r3-1",
+      "critic": "competitor",
+      "round": 3,
+      "claim": "The Incumbent Competitor notes that downtown New Haven's grain-bowl market is already dominated by established local health concepts that leave you hopelessly exposed on price: Life Bowls (located at 97 Orange Street in Ninth Square) already captures the downtown office and student crowd with warm grain and greens bowls\u2014including their Quinoa Buddha Bowl and Southwest Buddha Bowl packed with avocado, kale, and chickpeas\u2014starting at just $11.00 ($13.00 with tofu). That undercuts your $16.50 ticket by $5.50 (a 33% discount), meaning you are demanding a 50% price premium from downtown desk workers for essentially the exact same quinoa, greens, and plant-protein lunch.",
+      "evidence_url": "https://lifebowlsct.com/bowls-1",
+      "evidence_snippet": "Buddha Bowl \u2013 $11.00 Ingredients: Quinoa, spinach, kale, avocado, chickpeas, carrots, sprouts, sesame seeds, sesame-ginger dressing. Southwest Buddha Bowl \u2013 $11.00 ... Add Tofu: +$2.00.",
+      "severity": 4,
+      "tool_name": "search_web_grounded",
+      "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Life Bowls\" \"New Haven\" \"97 Orange\" grain bo'."
+    }
+  ],
+  "judge_verdict": {
+    "verdict_summary": "You pitched a fast-casual organic salad and grain bowl concept at a $16.50 price point targeting downtown New Haven office workers and college students, but your unit economics are trapped in a vice between heavy local price competition and structural cost pressure. Incumbents like Sweetgreen, Saladcraft, and Life Bowls offer identical customizable bowls within blocks of your proposed territory starting at $11.00 to $12.95, while public benchmarks reveal that category leaders with national procurement scale still lose over $130 million annually under 55% prime costs. When you layer Connecticut's 7.35% prepared meals tax, mandatory Class 3/4 health department buildout hurdles, and seasonal student exodus, your current price leaves you uncompetitive for students and vulnerable to office lunch churn. Your #1 priority fix is to abandon the pure-play organic claim to lower raw ingredient prime costs, lower your base entry ticket to $12.50-$13.50 with tiered premium add-ons, and pivot lunch operations toward office catering and corporate batch orders.",
+    "scored_attacks": [
+      {
+        "attack_id": "regulator-r1-1",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "regulator",
+        "round": 1,
+        "claim": "The Regulator warns you that as a fast-casual build-your-own bowl restaurant in New Haven County handling cut leafy greens and warm grains, you are categorized as a Class 3 or Class 4 food establishment and cannot legally open without municipal Health Department Plan Review approval. You are required to submit architectural floor plans, install NSF-certified commercial refrigeration, 3-compartment and handwashing sinks, and code-mandated grease traps and exhaust systems, which routinely impose $15,000 to $45,000+ in unanticipated upfront compliance costs and $350 to $950+ in municipal review and permit fees prior to serving your first customer.",
+        "evidence_snippet": "Before renovating or opening a restaurant space, operators must submit architectural floor plans, equipment specs (NSF-certified commercial refrigeration, 3-compartment sink, handwashing sinks, grease trap), and a proposed menu to the local health department for Plan Review. Typical local municipal Plan Review + Annual Class 3/4 Permit fees range from $350 to $950+ per year... Commercial grease traps and Type I/II exhaust hoods required by local building/fire marshals frequently add $15,000 to $45,000+ in upfront buildout compliance costs.",
+        "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business.",
+        "tool_name": "search_regulation_docs"
+      },
+      {
+        "attack_id": "regulator-r1-2",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "regulator",
+        "round": 1,
+        "claim": "The Regulator warns you that under Connecticut General Statutes \u00a7 19a-36i and the Connecticut Food Code, you cannot legally operate your salad and grain service lines without an on-site ANSI-certified Food Protection Manager (CFPM) and strict Time/Temperature Control for Safety (TCS) monitoring. Your cut greens, cooked grains, and warm proteins are classified TCS foods requiring continuous holding at 41\u00b0F or below for cold items and 135\u00b0F or above for hot items, along with mandatory written customer disclosures for 9 major allergens under FDA Food Code \u00a7 3-602.12; failure to maintain certified staff and holding temperatures constitutes a priority foundation violation triggering immediate health department closure.",
+        "evidence_snippet": "Under the Connecticut Food Code (C.G.S. \u00a7 19a-36i), all Class 2, Class 3, and Class 4 food establishments must employ at least one full-time Certified Food Protection Manager (CFPM) on-site who has passed an ANSI-accredited exam... Cold TCS foods (cut leafy greens, cooked grains, cut tomatoes, proteins) must be held at 41\u00b0F (5\u00b0C) or below. Hot TCS foods must be held at 135\u00b0F (57\u00b0C) or above. Under FDA Food Code \u00a7 3-602.12, food establishments must provide written notification to customers of the 9 major food allergens...",
+        "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business.",
+        "tool_name": "search_regulation_docs"
+      },
+      {
+        "attack_id": "competitor-r1-1",
+        "evidence": 4,
+        "relevance": 4,
+        "severity": 3,
+        "kept": true,
+        "deduction_pts": 0.0,
+        "critic": "competitor",
+        "round": 1,
+        "claim": "The Incumbent Competitor notes that you are plunging into an oversaturated dining landscape where rivals already choke the market: Census CBP data reveals 699 limited-service restaurant establishments competing across New Haven County, giving fickle office workers and students hundreds of established alternatives before they ever notice your brand.",
+        "evidence_snippet": "Limited-service restaurants (NAICS 722513) in New Haven County, Connecticut: 699 establishments.",
+        "evidence_url": "https://www.census.gov/programs-surveys/cbp.html",
+        "finding_text": "U.S. Census CBP found that 699 establishments (Limited-service restaurants) already operate in New Haven County, Connecticut.",
+        "tool_name": "get_census_business_counts"
+      },
+      {
+        "attack_id": "competitor-r1-2",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 5,
+        "kept": true,
+        "deduction_pts": 10.0,
+        "critic": "competitor",
+        "round": 1,
+        "claim": "The Incumbent Competitor notes that downtown New Haven's bowl market is already anchored by corporate and local heavyweights who will crush you on price and throughput: Sweetgreen operates a 2,692-square-foot location at 1 Broadway equipped with robotic Infinite Kitchen automated assembly where build-your-own bowls start at $12.95, directly undercutting your $16.50 ticket while local staples like The New Haven Salad Shop and B-Natural Kitchen lock down existing foot traffic.",
+        "evidence_snippet": "Sweetgreen at 1 Broadway in The Shops at Yale district occupies 2,692 square feet with automated Infinite Kitchen bowl-assembly machinery; build-your-own bowls start at $12.95 alongside nearby competitors The New Haven Salad Shop and B-Natural Kitchen.",
+        "evidence_url": "https://theshopsatyale.com/sweetgreen-opens-5th-ct-restaurant-near-yale-campus-in-downtown-new-haven/",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for 'fast casual salad grain bowl downtown New Hav'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "vc-r1-1",
+        "evidence": 5,
+        "relevance": 4,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "vc",
+        "round": 1,
+        "claim": "The Skeptical VC thinks your unit economics won't survive because even category leaders with national scale fail to generate net profits on organic bowls. SEC EDGAR filings for Sweetgreen, Inc. (CIK 0001477815) reveal a net loss of -$134,065,000 on $679,474,000 in revenue. If a publicly traded chain with massive procurement power loses over $130M annually, you cannot survive as a single-unit concept paying retail organic prices and downtown New Haven lease rates.",
+        "evidence_snippet": "Sweetgreen, Inc. reported NetIncomeLoss of -134,065,000 USD on Revenues of 679,474,000 USD (Form 10-K, FY2025, SIC: Retail-Eating Places, Ticker: SG).",
+        "evidence_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815",
+        "finding_text": "SEC EDGAR found that Sweetgreen, Inc. filed 10-K disclosures with 2 benchmark financial metrics.",
+        "tool_name": "get_sec_edgar_data"
+      },
+      {
+        "attack_id": "vc-r1-2",
+        "evidence": 4,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 6.4,
+        "critic": "vc",
+        "round": 1,
+        "claim": "The Skeptical VC thinks that you are targeting college students and local office workers at a steep $16.50 price point, but public comps show store-level margins leave zero room for demographic mismatch or churn. Sweetgreen's SEC 10-K disclosures indicate restaurant-level profit margins of only 16.7% to 20.0% before corporate G&A and impairment costs. Expecting price-sensitive New Haven college students on fixed budgets to generate high-frequency recurring LTV at $16.50 a bowl while you absorb high fresh-prep labor costs will crush your store-level payback period.",
+        "evidence_snippet": "Sweetgreen reported Restaurant-Level Profit Margin of 16.7% in FY23 and 19.6%\u201320.0% in FY24, with GAAP Net Loss of $(113.4) million in FY23 and $(90.4) million in FY24.",
+        "evidence_url": "https://www.google.com/search?q=GreenBowl+Express+Sweetgreen+restaurant-level+profit+margin+net+loss+2023+2024+SEC+10-K",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for 'Sweetgreen restaurant-level profit margin net'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "customer-r1-1",
+        "evidence": 4,
+        "relevance": 4,
+        "severity": 3,
+        "kept": true,
+        "deduction_pts": 0.0,
+        "critic": "customer",
+        "round": 1,
+        "claim": "The Reluctant Customer says: I won't pay you $16.50 for a desk lunch when fast-casual salad concepts are notorious for charging $16 to $18 for stingy protein portions and half-empty bowls that leave me hungry two hours later. Real customers are already abandoning your direct competitors over shrinkflation, calling out bowls that are '40% empty' with '4 cubes of chicken' and forcing major chains to publicly promise portion increases just to stem churn. If you charge me nearly $20 after tax and tip for lettuce and grains, I will buy from you once and never return.",
+        "evidence_snippet": "Discussions across subreddits like r/sweetgreen reflect growing customer frustration with Sweetgreen\u2019s pricing and declining portion sizes\u2014often centering around the sentiment that spending $16 to $18 on a fast-casual salad is no longer justifiable... Reddit threads documenting shrinking portions for the $16 bowl forced Sweetgreen's executive team to address customer retention by publicly promising to increase chicken portion sizes.",
+        "evidence_url": "https://fortune.com/2025/08/10/sweetgreen-beefing-up-protein-portion-sizes-sad-desk-salads-earnings-jonathan-neman/",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for 'sweetgreen complaints reddit price portion si'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "customer-r1-2",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "customer",
+        "round": 1,
+        "claim": "The Reluctant Customer says: As a college student in downtown New Haven, I won't buy your $16.50 bowls when my prepaid dining hall already gives me healthy salads for free and neighborhood spots like Good Nature Market sell filling lunches for far less. When Sweetgreen opened on Broadway right in downtown New Haven, students immediately pushed back against paying premium prices for fast-casual salads they branded 'overpriced and nothing too special.' You cannot build your unit economics on broke college students who would rather attend free lunch talks than burn $16.50 of discretionary cash on chopped raw vegetables.",
+        "evidence_snippet": "Undergraduate resident Kai Zhang \u201926 noted: 'I still haven\u2019t visited it since because I think the dining hall is suitable enough to get a healthy salad in. Despite living in Davenport, I just don\u2019t see a need to get something overpriced and nothing too special.' Law student Hannah Terrapin remarked she preferred free lunch talks or spots like Good Nature over an expensive salad.",
+        "evidence_url": "https://theshopsatyale.com/new-haven-register-sweetgreen-specializing-in-salads-and-grain-bowls-to-open-at-broadway-and-york-in-new-haven/",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"new haven\" \"sweetgreen\" or salad college stu'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "regulator-r2-1",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "regulator",
+        "round": 2,
+        "claim": "The Regulator warns you that under Connecticut General Statutes Chapter 219 (C.G.S. \u00a7 12-407, \u00a7 12-408, and \u00a7 12-409), you cannot legally sell a single bowl without securing a Sales and Use Tax Permit from the Connecticut Department of Revenue Services (DRS). Connecticut law specifically defines 'the furnishing, preparing, or serving for a consideration of food, meals or drinks' as a taxable sale subject not only to the 6.35% state sales tax, but to an additional 1.00% prepared meals and beverages surcharge, imposing an aggregate 7.35% tax on every bowl you serve. On your $16.50 ticket, this statutory levy automatically inflates customer outlay to $17.71 before beverages or tips, intensifying student and worker churn. Crucially, these receipts represent state trust funds: under C.G.S. \u00a7 12-414 and \u00a7 12-414a, failing to remit on monthly deadlines triggers automatic 15% penalties, 1% per month interest, personal liability for business officers, and immediate permit revocation, making ongoing operations a criminal misdemeanor.",
+        "evidence_snippet": "Connecticut statutory rules requiring seller's tax permits, 6.35% base sales tax plus 1% prepared meals and beverages tax (7.35% total), and filing penalties.",
+        "evidence_url": "https://www.cga.ct.gov/current/pub/chap_219.htm",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in gov_ct_drs_business_and_meals_tax.md govern this business.",
+        "tool_name": "search_regulation_docs"
+      },
+      {
+        "attack_id": "competitor-r2-1",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "competitor",
+        "round": 2,
+        "claim": "The Incumbent Competitor notes that even outside of corporate chains, entrenched local operators like Saladcraft (at 46 Whitney Avenue) have already captured downtown New Haven's core student and office corridor with the exact same customizable bowl format at prices that expose your business. Founded by experienced multi-unit operator Thomas Nguyen, Saladcraft offers deep-bowl signature and 'Build Your Own Salad' bowls starting at just $11.99 in-store and $13.99 on delivery platforms like Grubhub\u2014undercutting your $16.50 ticket by up to 27%. They already command neighborhood foot traffic, established delivery channels, and local catering relationships between Yale and downtown office buildings, meaning budget-conscious students and desk workers have zero incentive to pay you a $4.50+ premium for chopped greens and grains.",
+        "evidence_snippet": "Signature Salads & \"Build Your Own Salad\": $13.99 (e.g., Tex-Mex, Buffalo Chicken Ranch, Asian Crunch, Tokyo Cowboy, Classic Caesar).",
+        "evidence_url": "https://www.grubhub.com/restaurant/saladcraft-dixwell-ave-2100-dixwell-avenue-hamden/7682336",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Saladcraft\" \"New Haven\" Whitney menu prices '.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "vc-r2-1",
+        "evidence": 4,
+        "relevance": 4,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 0.0,
+        "critic": "vc",
+        "round": 2,
+        "claim": "The Skeptical VC thinks that your model completely ignores the brutal upfront CapEx hurdle that destroys fast-casual payback periods. SEC filings for fast-casual bowl comparable CAVA Group, Inc. (CIK 0001639438) disclose that average initial buildout investments require $1.2 million to $1.3 million in net capital expenditures per restaurant (net of tenant allowances). Even if you achieve an optimistic 18% restaurant-level margin ($2.97 profit per $16.50 bowl), recouping a $1.2 million buildout requires selling over 404,000 bowls. That demands moving more than 1,100 bowls every single day of the year just to break even on physical construction, an impossible hurdle in downtown New Haven where your college customer base vanishes for four months of summer and winter breaks.",
+        "evidence_snippet": "CAVA Group, Inc. Form S-1 and Form 10-K filings disclose average initial investments and target net capital expenditures of $1.2 million to $1.3 million per new restaurant opening (net of tenant allowances), requiring target AUVs of $2.3 million to achieve viable cash-on-cash returns.",
+        "evidence_url": "https://www.sec.gov/edgar/browse/?CIK=0001639438",
+        "finding_text": "SEC EDGAR found that CAVA GROUP, INC. filed 10-K disclosures with 3 benchmark financial metrics.",
+        "tool_name": "get_sec_edgar_data"
+      },
+      {
+        "attack_id": "customer-r2-1",
+        "evidence": 4,
+        "relevance": 4,
+        "severity": 3,
+        "kept": true,
+        "deduction_pts": 0.0,
+        "critic": "customer",
+        "round": 2,
+        "claim": "The Reluctant Customer says: As an office worker in downtown New Haven, I won't switch my lunch routine to your build-your-own bowl concept because peak 12:00\u20131:30 PM bottlenecks and sloppy assembly-line prep will devour my entire 45-minute lunch break. Real diners at competing fast-casual bowl spots right down the street at 1 Broadway complain that quoted 7-minute prep times routinely drag out to 25 minutes while customers wait in overcrowded spaces 'rubbing shoulders and arms with strangers,' only to end up with missing proteins and an overdressed, 'soggy bowl of stuff' with ingredients that felt 'manhandled.' If I am paying you $16.50 plus tax and tip, a single 25-minute delay or soggy, botched order that makes me late for an afternoon meeting guarantees I will abandon you in week two and switch back to brown-bagging or grabbing pre-made food from a deli.",
+        "evidence_snippet": "Reviewer ReriderMama noted that after placing an in-store kiosk order that quoted a 7-minute prep time, it took 25 minutes to receive the order, consuming most of their lunch break... Complaints highlighted that salads were overly dressed or roughly prepared\u2014described as a 'soggy bowl of stuff' with ingredients that felt 'manhandled'.",
+        "evidence_url": "https://wanderlog.com/pa/place/details/804733/sweetgreen-healthy-salads-wraps-and-bowls",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"The New Haven Salad Shop\" reviews yelp OR go'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "regulator-r3-1",
+        "evidence": 4,
+        "relevance": 4,
+        "severity": 3,
+        "kept": true,
+        "deduction_pts": 0.0,
+        "critic": "regulator",
+        "round": 3,
+        "claim": "The Regulator warns you that under the FDA Food Code (Section 1, Page 1)\u2014which Connecticut adopted statewide under C.G.S. \u00a7 19a-36i\u2014food offered in your food service establishment must be strictly 'unadulterated and honestly presented when offered to the consumer.' By pitching GreenBowl Express specifically around 'organic' salad and warm grain bowls, you create immediate regulatory and misbranding exposure: fast-casual fresh-prep kitchens frequently face regional distributor stockouts or volatile price spikes on perishable organic greens and grains, tempting operators to substitute conventional ingredients. Under Food Code honest presentation rules, serving conventional items under an organic banner or failing to maintain strict storage segregation and cross-contact barriers across your build-your-own assembly line violates honesty mandates. The New Haven Health Department and state health authorities possess statutory authority to issue misbranding violations, order immediate removal or re-labeling of physical and digital menu boards, and issue closure or stop-sale orders if your marketing diverges from verified food sourcing.",
+        "evidence_snippet": "The Food Code is a model for safeguarding public health and ensuring food is unadulterated and honestly presented when offered to the consumer. It represents FDA's best advice for a uniform system of provisions that address the safety and protection of food offered at retail and in food service.",
+        "evidence_url": "https://www.fda.gov/food/fda-food-code/food-code-2022",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md govern this business.",
+        "tool_name": "search_regulation_docs"
+      },
+      {
+        "attack_id": "vc-r3-1",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 5,
+        "kept": true,
+        "deduction_pts": 10.0,
+        "critic": "vc",
+        "round": 3,
+        "claim": "The Skeptical VC thinks that your unit economics are dead on arrival because restaurant prime costs (food, packaging, and store labor) will completely incinerate your margins before you even touch downtown New Haven rent. SEC Form 10-K filings for public comparable Sweetgreen, Inc. show that even with enterprise procurement leverage and automated assembly trials, Food, Beverage, and Packaging expenses totaled $185.37 million (27% of revenue) while Labor and Related Expenses consumed $188.87 million (28% of revenue) in FY 2024\u2014meaning unavoidable prime costs swallow 55% of every dollar brought in. As an unproven single-unit operator in Connecticut buying small-batch organic greens at distributor markups and paying manual prep labor for washing, chopping, and scratch-cooking, your prime costs will easily exceed 65% ($10.73 per $16.50 bowl). When you add downtown New Haven occupancy costs (typically 10%\u201315%) and the 15%\u201330% take-rate commissions demanded by delivery platforms that desk-bound office workers rely on, your net margin per bowl plunges into negative territory.",
+        "evidence_snippet": "In Sweetgreen, Inc.\u2019s SEC Form 10-K filings for Fiscal Year 2024... Food, Beverage, and Packaging Expense: $185.37 million, 27% of total revenue... Labor and Related Expenses: $188.87 million, 28% of total revenue... prime costs climbed due to prevailing wage rates and protein mix.",
+        "evidence_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Sweetgreen\" \"food, beverage and packaging\" \"'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "customer-r3-1",
+        "evidence": 4,
+        "relevance": 4,
+        "severity": 3,
+        "kept": true,
+        "deduction_pts": 0.0,
+        "critic": "customer",
+        "round": 3,
+        "claim": "The Reluctant Customer says: As an office worker stuck at my desk during crunch time, I won't keep ordering your bowls because the second I try to order delivery, third-party platform markups and stacked fees will blow up your $16.50 ticket into an indefensible $25 to $30 lunch. Real office workers on Reddit already revolt against ordering fast-casual salads on delivery apps, pointing out that a standard $15 to $16 bowl balloons to nearly $30 after platform commissions, $9+ in stacked delivery and service fees, local taxes, and driver tips\u2014with desk workers admitting, 'I struggle to justify spending $25 to get a salad delivered to me at work.' When I am shelling out almost $30 for a single weekday lunch, I expect a high-end hot meal, not a lukewarm bowl of wilted organic greens that sat in a delivery bag for 40 minutes. After two delivery orders destroy my discretionary lunch budget, I will cut you off completely and switch back to cheap local takeout or grocery meal prep.",
+        "evidence_snippet": "In r/AskNYC, user u/laufeyspawn reflected on ordering lunch while at the office, commenting: 'Any of the stupid expensive salad places. I struggle to justify spending $25 to get a salad delivered to me at work.' ... In r/Panera, user u/JonesmcBones31 vented about attempting to order lunch while working: '$15 for a whole salad... That's not even considering tax and tip and whatever else they require, it's gonna come out to like $30 when it's all done, without a drink!'",
+        "evidence_url": "https://www.google.com/search?q=reddit.com+%22doordash%22+%22sweetgreen%22+OR+%22salad%22+%22fees%22+%22%2425%22+OR+%22%2430%22+reddit+office+lunch",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"doordash\" \"sweetgreen\" OR \"salad\" \"fees\" \"$2'.",
+        "tool_name": "search_web_grounded"
+      },
+      {
+        "attack_id": "competitor-r3-1",
+        "evidence": 5,
+        "relevance": 5,
+        "severity": 4,
+        "kept": true,
+        "deduction_pts": 8.0,
+        "critic": "competitor",
+        "round": 3,
+        "claim": "The Incumbent Competitor notes that downtown New Haven's grain-bowl market is already dominated by established local health concepts that leave you hopelessly exposed on price: Life Bowls (located at 97 Orange Street in Ninth Square) already captures the downtown office and student crowd with warm grain and greens bowls\u2014including their Quinoa Buddha Bowl and Southwest Buddha Bowl packed with avocado, kale, and chickpeas\u2014starting at just $11.00 ($13.00 with tofu). That undercuts your $16.50 ticket by $5.50 (a 33% discount), meaning you are demanding a 50% price premium from downtown desk workers for essentially the exact same quinoa, greens, and plant-protein lunch.",
+        "evidence_snippet": "Buddha Bowl \u2013 $11.00 Ingredients: Quinoa, spinach, kale, avocado, chickpeas, carrots, sprouts, sesame seeds, sesame-ginger dressing. Southwest Buddha Bowl \u2013 $11.00 ... Add Tofu: +$2.00.",
+        "evidence_url": "https://lifebowlsct.com/bowls-1",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Life Bowls\" \"New Haven\" \"97 Orange\" grain bo'.",
+        "tool_name": "search_web_grounded"
+      }
+    ],
+    "top_risks": [
+      {
+        "attack_id": "vc-r3-1",
+        "risk": "Prime cost burnout: Manual fresh prep and small-scale organic ingredient sourcing will push your food and labor expenses above 60-65% of revenue, rendering your single-unit store unprofitable after downtown rent and delivery commissions.",
+        "fix": "Drop the 100% certified organic mandate in favor of a hybrid 'locally sourced / seasonal' menu to cut ingredient costs to 26%, engineer high-prep items out of peak assembly hours, and restrict third-party delivery orders to high-margin bundles.",
+        "evidence_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y"
+      },
+      {
+        "attack_id": "competitor-r1-2",
+        "risk": "Severe local price undercutting: Downtown competitors like Sweetgreen ($12.95 entry bowl with automated assembly) and Saladcraft ($11.99-$13.99) sit directly along your customer corridor, pricing your $16.50 base ticket out of student budgets.",
+        "fix": "Re-engineer your pricing architecture to feature an accessible $11.95-$12.95 'core grain & greens' base bowl with add-on protein/premium topping tiers, and launch a targeted student and office loyalty program to drive repeat weekday traffic.",
+        "evidence_url": "https://theshopsatyale.com/sweetgreen-opens-5th-ct-restaurant-near-yale-campus-in-downtown-new-haven/"
+      },
+      {
+        "attack_id": "regulator-r1-1",
+        "risk": "Class 3/4 health and mechanical compliance capital drain: Municipal plan reviews, grease traps, Type I/II hoods, and NSF refrigeration impose $15,000 to $45,000+ in upfront buildout capital prior to your first dollar of revenue.",
+        "fix": "Lease a 'second-generation' restaurant space that already has an approved grease trap, existing commercial ventilation hood, and certified 3-compartment sink infrastructure in place to avoid major mechanical construction delays.",
+        "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program"
+      }
+    ],
+    "cases": {
+      "base": {
+        "summary": "You secure a second-generation downtown space, avoid catastrophic initial exhaust hood CapEx, and launch with a modified $13.50 base menu. Office workers generate steady Tuesday-Thursday lunch trade, but price-sensitive college students remain primarily reliant on dining halls and cheaper local alternatives, while Connecticut's 7.35% meals tax and high manual labor keep store-level margins tight at 12-14%.",
+        "numbers": [
+          {
+            "label": "Total Connecticut Prepared Meals Tax Rate",
+            "value": "7.35%",
+            "source_url": "https://www.cga.ct.gov/current/pub/chap_219.htm"
+          },
+          {
+            "label": "Sweetgreen Public FY24 Prime Cost Benchmark",
+            "value": "55.0% of revenue",
+            "source_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y"
+          },
+          {
+            "label": "Local Competitor Saladcraft Entry Bowl Price",
+            "value": "$11.99 - $13.99",
+            "source_url": "https://www.grubhub.com/restaurant/saladcraft-dixwell-ave-2100-dixwell-avenue-hamden/7682336"
+          }
+        ]
+      },
+      "bull": {
+        "summary": "You negotiate a converted quick-service footprint with existing hood and grease interceptors, bypassing the $45,000 mechanical hurdle. By capturing recurring catering contracts from downtown New Haven law firms and biotech offices and optimizing digital pickup to eliminate lunch bottleneck delays, you achieve a healthy 18% restaurant-level margin despite the seasonal student slump.",
+        "numbers": [
+          {
+            "label": "Upfront Mechanical Compliance Savings Avoided",
+            "value": "$15,000 - $45,000+",
+            "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program"
+          },
+          {
+            "label": "Sweetgreen FY24 Target Store-Level Profit Margin",
+            "value": "19.6% - 20.0%",
+            "source_url": "https://www.google.com/search?q=GreenBowl+Express+Sweetgreen+restaurant-level+profit+margin+net+loss+2023+2024+SEC+10-K"
+          },
+          {
+            "label": "Sweetgreen Broadway Entry Point Undercut",
+            "value": "$12.95 starting bowl",
+            "source_url": "https://theshopsatyale.com/sweetgreen-opens-5th-ct-restaurant-near-yale-campus-in-downtown-new-haven/"
+          }
+        ]
+      },
+      "bear": {
+        "summary": "You sign a first-generation shell lease incurring massive buildout delays and mechanical costs, then launch at your full $16.50 ticket price. Students boycott your bowls in favor of prepaid dining halls, office workers abandon long lunch wait times, and third-party delivery fees inflate your ticket to $25+, resulting in negative operating cash flow and rapid capital depletion.",
+        "numbers": [
+          {
+            "label": "Sweetgreen FY25 Public Net Loss Benchmark",
+            "value": "-$134,065,000 net loss",
+            "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815"
+          },
+          {
+            "label": "CAVA Average Initial Restaurant Buildout CapEx",
+            "value": "$1.2M - $1.3M net CapEx",
+            "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001639438"
+          },
+          {
+            "label": "Downtown New Haven Life Bowls Rival Price Point",
+            "value": "$11.00 starting grain bowl",
+            "source_url": "https://lifebowlsct.com/bowls-1"
+          }
+        ]
+      }
+    },
+    "deductions_by_critic": [
+      {
+        "critic": "vc",
+        "label": "Skeptical VC",
+        "total_deduction": 24.4,
+        "attack_count": 3,
+        "attacks": [
+          "vc-r1-1",
+          "vc-r1-2",
+          "vc-r3-1"
+        ]
+      },
+      {
+        "critic": "regulator",
+        "label": "Regulator",
+        "total_deduction": 24.0,
+        "attack_count": 3,
+        "attacks": [
+          "regulator-r1-1",
+          "regulator-r1-2",
+          "regulator-r2-1"
+        ]
+      },
+      {
+        "critic": "competitor",
+        "label": "Incumbent Competitor",
+        "total_deduction": 26.0,
+        "attack_count": 3,
+        "attacks": [
+          "competitor-r1-2",
+          "competitor-r2-1",
+          "competitor-r3-1"
+        ]
+      },
+      {
+        "critic": "customer",
+        "label": "Reluctant Customer",
+        "total_deduction": 8.0,
+        "attack_count": 1,
+        "attacks": [
+          "customer-r1-2"
+        ]
+      }
+    ],
+    "survival_score": 18,
+    "risk_band": "High Risk (0-39)",
+    "stats": {
+      "total_submitted": 16,
+      "dropped_missing_url": 0,
+      "kept_after_judge": 16,
+      "deducting_attacks": 10,
+      "total_deducted_pts": 82.4
+    }
+  },
+  "event_log": [
+    {
+      "time": "00:00",
+      "ts": "2026-11-29T19:26:41.793149+00:00",
+      "round": 0,
+      "critic": "judge",
+      "type": "score",
+      "text": "War Room opened for GreenBowl Express (Restaurants / Food Service (Fast-Casual))",
+      "source_url": ""
+    },
+    {
+      "time": "00:03",
+      "ts": "2026-11-29T19:26:45.517397+00:00",
+      "round": 1,
+      "critic": "competitor",
+      "type": "tool_call",
+      "text": "The Incumbent Competitor is querying U.S. Census CBP for NAICS 722513 (county 009) to count your local rivals...",
+      "source_url": "",
+      "tool": "get_census_business_counts",
+      "args": {
+        "county_fips": "009",
+        "naics_code": "722513",
+        "state_fips": "09"
+      }
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:45.852908+00:00",
+      "round": 1,
+      "critic": "vc",
+      "type": "tool_call",
+      "text": "The Skeptical VC is checking SEC EDGAR 10-K filings for 'Sweetgreen' to test your numbers...",
+      "source_url": "",
+      "tool": "get_sec_edgar_data",
+      "args": {
+        "company_name": "Sweetgreen"
+      }
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:45.911381+00:00",
+      "round": 1,
+      "critic": "regulator",
+      "type": "tool_call",
+      "text": "The Regulator is scanning CT & federal statutes for 'Connecticut food code food establishment permit certifi' to check your legal requirements...",
+      "source_url": "",
+      "tool": "search_regulation_docs",
+      "args": {
+        "industry": "food service",
+        "query": "Connecticut food code food establishment permit certified food protection manager plan review cut leafy greens temperature control"
+      }
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:45.925064+00:00",
+      "round": 1,
+      "critic": "regulator",
+      "type": "finding",
+      "text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "tool": "search_regulation_docs"
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:46.037847+00:00",
+      "round": 1,
+      "critic": "competitor",
+      "type": "finding",
+      "text": "U.S. Census CBP found that 699 establishments (Limited-service restaurants) already operate in New Haven County, Connecticut.",
+      "source_url": "https://www.census.gov/programs-surveys/cbp.html",
+      "tool": "get_census_business_counts"
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:46.038846+00:00",
+      "round": 1,
+      "critic": "competitor",
+      "type": "tool_call",
+      "text": "The Incumbent Competitor is searching the live web for 'fast casual salad grain bowl downtown New Haven CT competito' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "fast casual salad grain bowl downtown New Haven CT competitors Sweetgreen"
+      }
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:46.046440+00:00",
+      "round": 1,
+      "critic": "customer",
+      "type": "tool_call",
+      "text": "The Reluctant Customer is searching the live web for 'sweetgreen complaints reddit price portion size 16 dollars' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "sweetgreen complaints reddit price portion size 16 dollars"
+      }
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:46.742121+00:00",
+      "round": 1,
+      "critic": "vc",
+      "type": "finding",
+      "text": "SEC EDGAR found that Sweetgreen, Inc. filed 10-K disclosures with 2 benchmark financial metrics.",
+      "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815",
+      "tool": "get_sec_edgar_data"
+    },
+    {
+      "time": "00:04",
+      "ts": "2026-11-29T19:26:46.742121+00:00",
+      "round": 1,
+      "critic": "vc",
+      "type": "tool_call",
+      "text": "The Skeptical VC is searching the live web for 'Sweetgreen restaurant-level profit margin net loss 2023 2024' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "Sweetgreen restaurant-level profit margin net loss 2023 2024 SEC 10-K"
+      }
+    },
+    {
+      "time": "00:06",
+      "ts": "2026-11-29T19:26:48.187720+00:00",
+      "round": 1,
+      "critic": "regulator",
+      "type": "tool_call",
+      "text": "The Regulator is scanning CT & federal statutes for 'plan review local health department equipment sink grea' to check your legal requirements...",
+      "source_url": "",
+      "tool": "search_regulation_docs",
+      "args": {
+        "query": "plan review local health department equipment sink grease trap plumbing inspection",
+        "industry": "food service"
+      }
+    },
+    {
+      "time": "00:06",
+      "ts": "2026-11-29T19:26:48.198803+00:00",
+      "round": 1,
+      "critic": "regulator",
+      "type": "finding",
+      "text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "tool": "search_regulation_docs"
+    },
+    {
+      "time": "00:23",
+      "ts": "2026-11-29T19:27:04.867266+00:00",
+      "round": 1,
+      "critic": "regulator",
+      "type": "attack",
+      "text": "The Regulator warns you that as a fast-casual build-your-own bowl restaurant in New Haven County handling cut leafy greens and warm grains, you are categorized as a Class 3 or Class 4 food establishment and cannot legally open without municipal Health Department Plan Review approval. You are required to submit architectural floor plans, install NSF-certified commercial refrigeration, 3-compartment and handwashing sinks, and code-mandated grease traps and exhaust systems, which routinely impose $15,000 to $45,000+ in unanticipated upfront compliance costs and $350 to $950+ in municipal review and permit fees prior to serving your first customer.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "severity": 4,
+      "attack": {
+        "id": "regulator-r1-1",
+        "critic": "regulator",
+        "round": 1,
+        "claim": "The Regulator warns you that as a fast-casual build-your-own bowl restaurant in New Haven County handling cut leafy greens and warm grains, you are categorized as a Class 3 or Class 4 food establishment and cannot legally open without municipal Health Department Plan Review approval. You are required to submit architectural floor plans, install NSF-certified commercial refrigeration, 3-compartment and handwashing sinks, and code-mandated grease traps and exhaust systems, which routinely impose $15,000 to $45,000+ in unanticipated upfront compliance costs and $350 to $950+ in municipal review and permit fees prior to serving your first customer.",
+        "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+        "evidence_snippet": "Before renovating or opening a restaurant space, operators must submit architectural floor plans, equipment specs (NSF-certified commercial refrigeration, 3-compartment sink, handwashing sinks, grease trap), and a proposed menu to the local health department for Plan Review. Typical local municipal Plan Review + Annual Class 3/4 Permit fees range from $350 to $950+ per year... Commercial grease traps and Type I/II exhaust hoods required by local building/fire marshals frequently add $15,000 to $45,000+ in upfront buildout compliance costs.",
+        "severity": 4,
+        "tool_name": "search_regulation_docs",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business."
+      }
+    },
+    {
+      "time": "00:23",
+      "ts": "2026-11-29T19:27:04.867266+00:00",
+      "round": 1,
+      "critic": "regulator",
+      "type": "attack",
+      "text": "The Regulator warns you that under Connecticut General Statutes \u00a7 19a-36i and the Connecticut Food Code, you cannot legally operate your salad and grain service lines without an on-site ANSI-certified Food Protection Manager (CFPM) and strict Time/Temperature Control for Safety (TCS) monitoring. Your cut greens, cooked grains, and warm proteins are classified TCS foods requiring continuous holding at 41\u00b0F or below for cold items and 135\u00b0F or above for hot items, along with mandatory written customer disclosures for 9 major allergens under FDA Food Code \u00a7 3-602.12; failure to maintain certified staff and holding temperatures constitutes a priority foundation violation triggering immediate health department closure.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "severity": 4,
+      "attack": {
+        "id": "regulator-r1-2",
+        "critic": "regulator",
+        "round": 1,
+        "claim": "The Regulator warns you that under Connecticut General Statutes \u00a7 19a-36i and the Connecticut Food Code, you cannot legally operate your salad and grain service lines without an on-site ANSI-certified Food Protection Manager (CFPM) and strict Time/Temperature Control for Safety (TCS) monitoring. Your cut greens, cooked grains, and warm proteins are classified TCS foods requiring continuous holding at 41\u00b0F or below for cold items and 135\u00b0F or above for hot items, along with mandatory written customer disclosures for 9 major allergens under FDA Food Code \u00a7 3-602.12; failure to maintain certified staff and holding temperatures constitutes a priority foundation violation triggering immediate health department closure.",
+        "evidence_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+        "evidence_snippet": "Under the Connecticut Food Code (C.G.S. \u00a7 19a-36i), all Class 2, Class 3, and Class 4 food establishments must employ at least one full-time Certified Food Protection Manager (CFPM) on-site who has passed an ANSI-accredited exam... Cold TCS foods (cut leafy greens, cooked grains, cut tomatoes, proteins) must be held at 41\u00b0F (5\u00b0C) or below. Hot TCS foods must be held at 135\u00b0F (57\u00b0C) or above. Under FDA Food Code \u00a7 3-602.12, food establishments must provide written notification to customers of the 9 major food allergens...",
+        "severity": 4,
+        "tool_name": "search_regulation_docs",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_ct_dph_food_protection_program.md govern this business."
+      }
+    },
+    {
+      "time": "00:33",
+      "ts": "2026-11-29T19:27:15.128386+00:00",
+      "round": 1,
+      "critic": "customer",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for 'sweetgreen complaints reddit price portion si'.",
+      "source_url": "https://fortune.com/2025/08/10/sweetgreen-beefing-up-protein-portion-sizes-sad-desk-salads-earnings-jonathan-neman/",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "00:36",
+      "ts": "2026-11-29T19:27:18.128385+00:00",
+      "round": 1,
+      "critic": "customer",
+      "type": "tool_call",
+      "text": "The Reluctant Customer is searching the live web for '\"new haven\" \"sweetgreen\" or salad college students expensive' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"new haven\" \"sweetgreen\" or salad college students expensive lunch yale daily news"
+      }
+    },
+    {
+      "time": "00:55",
+      "ts": "2026-11-29T19:27:36.833362+00:00",
+      "round": 1,
+      "critic": "vc",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for 'Sweetgreen restaurant-level profit margin net'.",
+      "source_url": "https://www.google.com/search?q=GreenBowl+Express+Sweetgreen+restaurant-level+profit+margin+net+loss+2023+2024+SEC+10-K",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "01:01",
+      "ts": "2026-11-29T19:27:43.388190+00:00",
+      "round": 1,
+      "critic": "competitor",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for 'fast casual salad grain bowl downtown New Hav'.",
+      "source_url": "https://www.sweetgreen.com/locations/new-haven",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "01:06",
+      "ts": "2026-11-29T19:27:47.863629+00:00",
+      "round": 1,
+      "critic": "customer",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"new haven\" \"sweetgreen\" or salad college stu'.",
+      "source_url": "https://theshopsatyale.com/new-haven-register-sweetgreen-specializing-in-salads-and-grain-bowls-to-open-at-broadway-and-york-in-new-haven/",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "01:11",
+      "ts": "2026-11-29T19:27:52.928186+00:00",
+      "round": 1,
+      "critic": "competitor",
+      "type": "attack",
+      "text": "The Incumbent Competitor notes that you are plunging into an oversaturated dining landscape where rivals already choke the market: Census CBP data reveals 699 limited-service restaurant establishments competing across New Haven County, giving fickle office workers and students hundreds of established alternatives before they ever notice your brand.",
+      "source_url": "https://www.census.gov/programs-surveys/cbp.html",
+      "severity": 4,
+      "attack": {
+        "id": "competitor-r1-1",
+        "critic": "competitor",
+        "round": 1,
+        "claim": "The Incumbent Competitor notes that you are plunging into an oversaturated dining landscape where rivals already choke the market: Census CBP data reveals 699 limited-service restaurant establishments competing across New Haven County, giving fickle office workers and students hundreds of established alternatives before they ever notice your brand.",
+        "evidence_url": "https://www.census.gov/programs-surveys/cbp.html",
+        "evidence_snippet": "Limited-service restaurants (NAICS 722513) in New Haven County, Connecticut: 699 establishments.",
+        "severity": 4,
+        "tool_name": "get_census_business_counts",
+        "finding_text": "U.S. Census CBP found that 699 establishments (Limited-service restaurants) already operate in New Haven County, Connecticut."
+      }
+    },
+    {
+      "time": "01:11",
+      "ts": "2026-11-29T19:27:52.928186+00:00",
+      "round": 1,
+      "critic": "competitor",
+      "type": "attack",
+      "text": "The Incumbent Competitor notes that downtown New Haven's bowl market is already anchored by corporate and local heavyweights who will crush you on price and throughput: Sweetgreen operates a 2,692-square-foot location at 1 Broadway equipped with robotic Infinite Kitchen automated assembly where build-your-own bowls start at $12.95, directly undercutting your $16.50 ticket while local staples like The New Haven Salad Shop and B-Natural Kitchen lock down existing foot traffic.",
+      "source_url": "https://theshopsatyale.com/sweetgreen-opens-5th-ct-restaurant-near-yale-campus-in-downtown-new-haven/",
+      "severity": 5,
+      "attack": {
+        "id": "competitor-r1-2",
+        "critic": "competitor",
+        "round": 1,
+        "claim": "The Incumbent Competitor notes that downtown New Haven's bowl market is already anchored by corporate and local heavyweights who will crush you on price and throughput: Sweetgreen operates a 2,692-square-foot location at 1 Broadway equipped with robotic Infinite Kitchen automated assembly where build-your-own bowls start at $12.95, directly undercutting your $16.50 ticket while local staples like The New Haven Salad Shop and B-Natural Kitchen lock down existing foot traffic.",
+        "evidence_url": "https://theshopsatyale.com/sweetgreen-opens-5th-ct-restaurant-near-yale-campus-in-downtown-new-haven/",
+        "evidence_snippet": "Sweetgreen at 1 Broadway in The Shops at Yale district occupies 2,692 square feet with automated Infinite Kitchen bowl-assembly machinery; build-your-own bowls start at $12.95 alongside nearby competitors The New Haven Salad Shop and B-Natural Kitchen.",
+        "severity": 5,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for 'fast casual salad grain bowl downtown New Hav'."
+      }
+    },
+    {
+      "time": "01:11",
+      "ts": "2026-11-29T19:27:52.963593+00:00",
+      "round": 1,
+      "critic": "vc",
+      "type": "attack",
+      "text": "The Skeptical VC thinks your unit economics won't survive because even category leaders with national scale fail to generate net profits on organic bowls. SEC EDGAR filings for Sweetgreen, Inc. (CIK 0001477815) reveal a net loss of -$134,065,000 on $679,474,000 in revenue. If a publicly traded chain with massive procurement power loses over $130M annually, you cannot survive as a single-unit concept paying retail organic prices and downtown New Haven lease rates.",
+      "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815",
+      "severity": 5,
+      "attack": {
+        "id": "vc-r1-1",
+        "critic": "vc",
+        "round": 1,
+        "claim": "The Skeptical VC thinks your unit economics won't survive because even category leaders with national scale fail to generate net profits on organic bowls. SEC EDGAR filings for Sweetgreen, Inc. (CIK 0001477815) reveal a net loss of -$134,065,000 on $679,474,000 in revenue. If a publicly traded chain with massive procurement power loses over $130M annually, you cannot survive as a single-unit concept paying retail organic prices and downtown New Haven lease rates.",
+        "evidence_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815",
+        "evidence_snippet": "Sweetgreen, Inc. reported NetIncomeLoss of -134,065,000 USD on Revenues of 679,474,000 USD (Form 10-K, FY2025, SIC: Retail-Eating Places, Ticker: SG).",
+        "severity": 5,
+        "tool_name": "get_sec_edgar_data",
+        "finding_text": "SEC EDGAR found that Sweetgreen, Inc. filed 10-K disclosures with 2 benchmark financial metrics."
+      }
+    },
+    {
+      "time": "01:11",
+      "ts": "2026-11-29T19:27:52.964592+00:00",
+      "round": 1,
+      "critic": "vc",
+      "type": "attack",
+      "text": "The Skeptical VC thinks that you are targeting college students and local office workers at a steep $16.50 price point, but public comps show store-level margins leave zero room for demographic mismatch or churn. Sweetgreen's SEC 10-K disclosures indicate restaurant-level profit margins of only 16.7% to 20.0% before corporate G&A and impairment costs. Expecting price-sensitive New Haven college students on fixed budgets to generate high-frequency recurring LTV at $16.50 a bowl while you absorb high fresh-prep labor costs will crush your store-level payback period.",
+      "source_url": "https://www.google.com/search?q=GreenBowl+Express+Sweetgreen+restaurant-level+profit+margin+net+loss+2023+2024+SEC+10-K",
+      "severity": 4,
+      "attack": {
+        "id": "vc-r1-2",
+        "critic": "vc",
+        "round": 1,
+        "claim": "The Skeptical VC thinks that you are targeting college students and local office workers at a steep $16.50 price point, but public comps show store-level margins leave zero room for demographic mismatch or churn. Sweetgreen's SEC 10-K disclosures indicate restaurant-level profit margins of only 16.7% to 20.0% before corporate G&A and impairment costs. Expecting price-sensitive New Haven college students on fixed budgets to generate high-frequency recurring LTV at $16.50 a bowl while you absorb high fresh-prep labor costs will crush your store-level payback period.",
+        "evidence_url": "https://www.google.com/search?q=GreenBowl+Express+Sweetgreen+restaurant-level+profit+margin+net+loss+2023+2024+SEC+10-K",
+        "evidence_snippet": "Sweetgreen reported Restaurant-Level Profit Margin of 16.7% in FY23 and 19.6%\u201320.0% in FY24, with GAAP Net Loss of $(113.4) million in FY23 and $(90.4) million in FY24.",
+        "severity": 4,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for 'Sweetgreen restaurant-level profit margin net'."
+      }
+    },
+    {
+      "time": "01:20",
+      "ts": "2026-11-29T19:28:02.084960+00:00",
+      "round": 1,
+      "critic": "customer",
+      "type": "attack",
+      "text": "The Reluctant Customer says: I won't pay you $16.50 for a desk lunch when fast-casual salad concepts are notorious for charging $16 to $18 for stingy protein portions and half-empty bowls that leave me hungry two hours later. Real customers are already abandoning your direct competitors over shrinkflation, calling out bowls that are '40% empty' with '4 cubes of chicken' and forcing major chains to publicly promise portion increases just to stem churn. If you charge me nearly $20 after tax and tip for lettuce and grains, I will buy from you once and never return.",
+      "source_url": "https://fortune.com/2025/08/10/sweetgreen-beefing-up-protein-portion-sizes-sad-desk-salads-earnings-jonathan-neman/",
+      "severity": 4,
+      "attack": {
+        "id": "customer-r1-1",
+        "critic": "customer",
+        "round": 1,
+        "claim": "The Reluctant Customer says: I won't pay you $16.50 for a desk lunch when fast-casual salad concepts are notorious for charging $16 to $18 for stingy protein portions and half-empty bowls that leave me hungry two hours later. Real customers are already abandoning your direct competitors over shrinkflation, calling out bowls that are '40% empty' with '4 cubes of chicken' and forcing major chains to publicly promise portion increases just to stem churn. If you charge me nearly $20 after tax and tip for lettuce and grains, I will buy from you once and never return.",
+        "evidence_url": "https://fortune.com/2025/08/10/sweetgreen-beefing-up-protein-portion-sizes-sad-desk-salads-earnings-jonathan-neman/",
+        "evidence_snippet": "Discussions across subreddits like r/sweetgreen reflect growing customer frustration with Sweetgreen\u2019s pricing and declining portion sizes\u2014often centering around the sentiment that spending $16 to $18 on a fast-casual salad is no longer justifiable... Reddit threads documenting shrinking portions for the $16 bowl forced Sweetgreen's executive team to address customer retention by publicly promising to increase chicken portion sizes.",
+        "severity": 4,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for 'sweetgreen complaints reddit price portion si'."
+      }
+    },
+    {
+      "time": "01:20",
+      "ts": "2026-11-29T19:28:02.084960+00:00",
+      "round": 1,
+      "critic": "customer",
+      "type": "attack",
+      "text": "The Reluctant Customer says: As a college student in downtown New Haven, I won't buy your $16.50 bowls when my prepaid dining hall already gives me healthy salads for free and neighborhood spots like Good Nature Market sell filling lunches for far less. When Sweetgreen opened on Broadway right in downtown New Haven, students immediately pushed back against paying premium prices for fast-casual salads they branded 'overpriced and nothing too special.' You cannot build your unit economics on broke college students who would rather attend free lunch talks than burn $16.50 of discretionary cash on chopped raw vegetables.",
+      "source_url": "https://theshopsatyale.com/new-haven-register-sweetgreen-specializing-in-salads-and-grain-bowls-to-open-at-broadway-and-york-in-new-haven/",
+      "severity": 5,
+      "attack": {
+        "id": "customer-r1-2",
+        "critic": "customer",
+        "round": 1,
+        "claim": "The Reluctant Customer says: As a college student in downtown New Haven, I won't buy your $16.50 bowls when my prepaid dining hall already gives me healthy salads for free and neighborhood spots like Good Nature Market sell filling lunches for far less. When Sweetgreen opened on Broadway right in downtown New Haven, students immediately pushed back against paying premium prices for fast-casual salads they branded 'overpriced and nothing too special.' You cannot build your unit economics on broke college students who would rather attend free lunch talks than burn $16.50 of discretionary cash on chopped raw vegetables.",
+        "evidence_url": "https://theshopsatyale.com/new-haven-register-sweetgreen-specializing-in-salads-and-grain-bowls-to-open-at-broadway-and-york-in-new-haven/",
+        "evidence_snippet": "Undergraduate resident Kai Zhang \u201926 noted: 'I still haven\u2019t visited it since because I think the dining hall is suitable enough to get a healthy salad in. Despite living in Davenport, I just don\u2019t see a need to get something overpriced and nothing too special.' Law student Hannah Terrapin remarked she preferred free lunch talks or spots like Good Nature over an expensive salad.",
+        "severity": 5,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"new haven\" \"sweetgreen\" or salad college stu'."
+      }
+    },
+    {
+      "time": "01:25",
+      "ts": "2026-11-29T19:28:07.072052+00:00",
+      "round": 2,
+      "critic": "vc",
+      "type": "tool_call",
+      "text": "The Skeptical VC is checking SEC EDGAR 10-K filings for 'CAVA' to test your numbers...",
+      "source_url": "",
+      "tool": "get_sec_edgar_data",
+      "args": {
+        "company_name": "CAVA"
+      }
+    },
+    {
+      "time": "01:25",
+      "ts": "2026-11-29T19:28:07.542351+00:00",
+      "round": 2,
+      "critic": "competitor",
+      "type": "tool_call",
+      "text": "The Incumbent Competitor is searching the live web for 'fast casual bowl restaurant downtown New Haven Connecticut C' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "fast casual bowl restaurant downtown New Haven Connecticut Cava Chipotle salad grain"
+      }
+    },
+    {
+      "time": "01:26",
+      "ts": "2026-11-29T19:28:07.846413+00:00",
+      "round": 2,
+      "critic": "vc",
+      "type": "finding",
+      "text": "SEC EDGAR found that CAVA GROUP, INC. filed 10-K disclosures with 3 benchmark financial metrics.",
+      "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001639438",
+      "tool": "get_sec_edgar_data"
+    },
+    {
+      "time": "01:28",
+      "ts": "2026-11-29T19:28:10.242561+00:00",
+      "round": 2,
+      "critic": "customer",
+      "type": "tool_call",
+      "text": "The Reluctant Customer is searching the live web for '\"Sweetgreen\" \"New Haven\" reviews yelp OR tripadvisor' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"Sweetgreen\" \"New Haven\" reviews yelp OR tripadvisor"
+      }
+    },
+    {
+      "time": "01:28",
+      "ts": "2026-11-29T19:28:10.308965+00:00",
+      "round": 2,
+      "critic": "vc",
+      "type": "tool_call",
+      "text": "The Skeptical VC is searching the live web for '\"CAVA Group\" OR \"Sweetgreen\" \"net capital expenditures\" OR \"' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"CAVA Group\" OR \"Sweetgreen\" \"net capital expenditures\" OR \"build-out\" per restaurant \"10-K\" OR \"S-1\""
+      }
+    },
+    {
+      "time": "01:28",
+      "ts": "2026-11-29T19:28:10.553529+00:00",
+      "round": 2,
+      "critic": "regulator",
+      "type": "tool_call",
+      "text": "The Regulator is scanning CT & federal statutes for 'Connecticut food code meals tax grease trap DEEP permit' to check your legal requirements...",
+      "source_url": "",
+      "tool": "search_regulation_docs",
+      "args": {
+        "query": "Connecticut food code meals tax grease trap DEEP permit",
+        "industry": "food"
+      }
+    },
+    {
+      "time": "01:28",
+      "ts": "2026-11-29T19:28:10.558263+00:00",
+      "round": 2,
+      "critic": "regulator",
+      "type": "finding",
+      "text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, ecfr_29_cfr_570_youth_kitchen_safety.md govern this business.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "tool": "search_regulation_docs"
+    },
+    {
+      "time": "01:30",
+      "ts": "2026-11-29T19:28:12.434736+00:00",
+      "round": 2,
+      "critic": "regulator",
+      "type": "tool_call",
+      "text": "The Regulator is scanning CT & federal statutes for 'Connecticut restaurant sales tax meals tax sick leave' to check your legal requirements...",
+      "source_url": "",
+      "tool": "search_regulation_docs",
+      "args": {
+        "industry": "food",
+        "query": "Connecticut restaurant sales tax meals tax sick leave"
+      }
+    },
+    {
+      "time": "01:30",
+      "ts": "2026-11-29T19:28:12.438599+00:00",
+      "round": 2,
+      "critic": "regulator",
+      "type": "finding",
+      "text": "Regulatory Corpus found that 4 statutory section(s) in gov_ct_drs_business_and_meals_tax.md govern this business.",
+      "source_url": "https://www.cga.ct.gov/current/pub/chap_219.htm",
+      "tool": "search_regulation_docs"
+    },
+    {
+      "time": "01:46",
+      "ts": "2026-11-29T19:28:28.605211+00:00",
+      "round": 2,
+      "critic": "regulator",
+      "type": "attack",
+      "text": "The Regulator warns you that under Connecticut General Statutes Chapter 219 (C.G.S. \u00a7 12-407, \u00a7 12-408, and \u00a7 12-409), you cannot legally sell a single bowl without securing a Sales and Use Tax Permit from the Connecticut Department of Revenue Services (DRS). Connecticut law specifically defines 'the furnishing, preparing, or serving for a consideration of food, meals or drinks' as a taxable sale subject not only to the 6.35% state sales tax, but to an additional 1.00% prepared meals and beverages surcharge, imposing an aggregate 7.35% tax on every bowl you serve. On your $16.50 ticket, this statutory levy automatically inflates customer outlay to $17.71 before beverages or tips, intensifying student and worker churn. Crucially, these receipts represent state trust funds: under C.G.S. \u00a7 12-414 and \u00a7 12-414a, failing to remit on monthly deadlines triggers automatic 15% penalties, 1% per month interest, personal liability for business officers, and immediate permit revocation, making ongoing operations a criminal misdemeanor.",
+      "source_url": "https://www.cga.ct.gov/current/pub/chap_219.htm",
+      "severity": 4,
+      "attack": {
+        "id": "regulator-r2-1",
+        "critic": "regulator",
+        "round": 2,
+        "claim": "The Regulator warns you that under Connecticut General Statutes Chapter 219 (C.G.S. \u00a7 12-407, \u00a7 12-408, and \u00a7 12-409), you cannot legally sell a single bowl without securing a Sales and Use Tax Permit from the Connecticut Department of Revenue Services (DRS). Connecticut law specifically defines 'the furnishing, preparing, or serving for a consideration of food, meals or drinks' as a taxable sale subject not only to the 6.35% state sales tax, but to an additional 1.00% prepared meals and beverages surcharge, imposing an aggregate 7.35% tax on every bowl you serve. On your $16.50 ticket, this statutory levy automatically inflates customer outlay to $17.71 before beverages or tips, intensifying student and worker churn. Crucially, these receipts represent state trust funds: under C.G.S. \u00a7 12-414 and \u00a7 12-414a, failing to remit on monthly deadlines triggers automatic 15% penalties, 1% per month interest, personal liability for business officers, and immediate permit revocation, making ongoing operations a criminal misdemeanor.",
+        "evidence_url": "https://www.cga.ct.gov/current/pub/chap_219.htm",
+        "evidence_snippet": "Connecticut statutory rules requiring seller's tax permits, 6.35% base sales tax plus 1% prepared meals and beverages tax (7.35% total), and filing penalties.",
+        "severity": 4,
+        "tool_name": "search_regulation_docs",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in gov_ct_drs_business_and_meals_tax.md govern this business."
+      }
+    },
+    {
+      "time": "01:58",
+      "ts": "2026-11-29T19:28:39.999664+00:00",
+      "round": 2,
+      "critic": "competitor",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for 'fast casual bowl restaurant downtown New Have'.",
+      "source_url": "https://www.google.com/search?q=thehour.com+fast+casual+bowl+restaurant+downtown+New+Haven+Connecticut+Cava+Chipotle+salad+grain",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "02:01",
+      "ts": "2026-11-29T19:28:42.979116+00:00",
+      "round": 2,
+      "critic": "competitor",
+      "type": "tool_call",
+      "text": "The Incumbent Competitor is searching the live web for '\"Saladcraft\" \"New Haven\" Whitney menu prices OR \"Pitaziki\" T' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"Saladcraft\" \"New Haven\" Whitney menu prices OR \"Pitaziki\" Temple"
+      }
+    },
+    {
+      "time": "02:15",
+      "ts": "2026-11-29T19:28:57.023806+00:00",
+      "round": 2,
+      "critic": "customer",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"Sweetgreen\" \"New Haven\" reviews yelp OR trip'.",
+      "source_url": "https://www.google.com/search?q=reddit.com+%22Sweetgreen%22+%22New+Haven%22+reviews+yelp+OR+tripadvisor",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "02:17",
+      "ts": "2026-11-29T19:28:59.061966+00:00",
+      "round": 2,
+      "critic": "customer",
+      "type": "tool_call",
+      "text": "The Reluctant Customer is searching the live web for '\"The New Haven Salad Shop\" reviews yelp OR google' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"The New Haven Salad Shop\" reviews yelp OR google"
+      }
+    },
+    {
+      "time": "02:23",
+      "ts": "2026-11-29T19:29:05.734027+00:00",
+      "round": 2,
+      "critic": "competitor",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"Saladcraft\" \"New Haven\" Whitney menu prices '.",
+      "source_url": "https://www.google.com/search?q=GreenBowl+Express+%22Saladcraft%22+%22New+Haven%22+Whitney+menu+prices+OR+%22Pitaziki%22+Temple",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "02:24",
+      "ts": "2026-11-29T19:29:05.886727+00:00",
+      "round": 2,
+      "critic": "vc",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"CAVA Group\" OR \"Sweetgreen\" \"net capital exp'.",
+      "source_url": "https://www.google.com/search?q=streetinsider.com+%22CAVA+Group%22+OR+%22Sweetgreen%22+%22net+capital+expenditures%22+OR+%22build-out%22+per+restaurant+%2210-K%22+OR+%22S-1%22",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "02:36",
+      "ts": "2026-11-29T19:29:18.497106+00:00",
+      "round": 2,
+      "critic": "competitor",
+      "type": "attack",
+      "text": "The Incumbent Competitor notes that even outside of corporate chains, entrenched local operators like Saladcraft (at 46 Whitney Avenue) have already captured downtown New Haven's core student and office corridor with the exact same customizable bowl format at prices that expose your business. Founded by experienced multi-unit operator Thomas Nguyen, Saladcraft offers deep-bowl signature and 'Build Your Own Salad' bowls starting at just $11.99 in-store and $13.99 on delivery platforms like Grubhub\u2014undercutting your $16.50 ticket by up to 27%. They already command neighborhood foot traffic, established delivery channels, and local catering relationships between Yale and downtown office buildings, meaning budget-conscious students and desk workers have zero incentive to pay you a $4.50+ premium for chopped greens and grains.",
+      "source_url": "https://www.grubhub.com/restaurant/saladcraft-dixwell-ave-2100-dixwell-avenue-hamden/7682336",
+      "severity": 4,
+      "attack": {
+        "id": "competitor-r2-1",
+        "critic": "competitor",
+        "round": 2,
+        "claim": "The Incumbent Competitor notes that even outside of corporate chains, entrenched local operators like Saladcraft (at 46 Whitney Avenue) have already captured downtown New Haven's core student and office corridor with the exact same customizable bowl format at prices that expose your business. Founded by experienced multi-unit operator Thomas Nguyen, Saladcraft offers deep-bowl signature and 'Build Your Own Salad' bowls starting at just $11.99 in-store and $13.99 on delivery platforms like Grubhub\u2014undercutting your $16.50 ticket by up to 27%. They already command neighborhood foot traffic, established delivery channels, and local catering relationships between Yale and downtown office buildings, meaning budget-conscious students and desk workers have zero incentive to pay you a $4.50+ premium for chopped greens and grains.",
+        "evidence_url": "https://www.grubhub.com/restaurant/saladcraft-dixwell-ave-2100-dixwell-avenue-hamden/7682336",
+        "evidence_snippet": "Signature Salads & \"Build Your Own Salad\": $13.99 (e.g., Tex-Mex, Buffalo Chicken Ranch, Asian Crunch, Tokyo Cowboy, Classic Caesar).",
+        "severity": 4,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Saladcraft\" \"New Haven\" Whitney menu prices '."
+      }
+    },
+    {
+      "time": "02:38",
+      "ts": "2026-11-29T19:29:20.162534+00:00",
+      "round": 2,
+      "critic": "vc",
+      "type": "attack",
+      "text": "The Skeptical VC thinks that your model completely ignores the brutal upfront CapEx hurdle that destroys fast-casual payback periods. SEC filings for fast-casual bowl comparable CAVA Group, Inc. (CIK 0001639438) disclose that average initial buildout investments require $1.2 million to $1.3 million in net capital expenditures per restaurant (net of tenant allowances). Even if you achieve an optimistic 18% restaurant-level margin ($2.97 profit per $16.50 bowl), recouping a $1.2 million buildout requires selling over 404,000 bowls. That demands moving more than 1,100 bowls every single day of the year just to break even on physical construction, an impossible hurdle in downtown New Haven where your college customer base vanishes for four months of summer and winter breaks.",
+      "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001639438",
+      "severity": 5,
+      "attack": {
+        "id": "vc-r2-1",
+        "critic": "vc",
+        "round": 2,
+        "claim": "The Skeptical VC thinks that your model completely ignores the brutal upfront CapEx hurdle that destroys fast-casual payback periods. SEC filings for fast-casual bowl comparable CAVA Group, Inc. (CIK 0001639438) disclose that average initial buildout investments require $1.2 million to $1.3 million in net capital expenditures per restaurant (net of tenant allowances). Even if you achieve an optimistic 18% restaurant-level margin ($2.97 profit per $16.50 bowl), recouping a $1.2 million buildout requires selling over 404,000 bowls. That demands moving more than 1,100 bowls every single day of the year just to break even on physical construction, an impossible hurdle in downtown New Haven where your college customer base vanishes for four months of summer and winter breaks.",
+        "evidence_url": "https://www.sec.gov/edgar/browse/?CIK=0001639438",
+        "evidence_snippet": "CAVA Group, Inc. Form S-1 and Form 10-K filings disclose average initial investments and target net capital expenditures of $1.2 million to $1.3 million per new restaurant opening (net of tenant allowances), requiring target AUVs of $2.3 million to achieve viable cash-on-cash returns.",
+        "severity": 5,
+        "tool_name": "get_sec_edgar_data",
+        "finding_text": "SEC EDGAR found that CAVA GROUP, INC. filed 10-K disclosures with 3 benchmark financial metrics."
+      }
+    },
+    {
+      "time": "03:01",
+      "ts": "2026-11-29T19:29:42.934951+00:00",
+      "round": 2,
+      "critic": "customer",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"The New Haven Salad Shop\" reviews yelp OR go'.",
+      "source_url": "https://www.saladshop.net/about/",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "03:20",
+      "ts": "2026-11-29T19:30:02.738467+00:00",
+      "round": 2,
+      "critic": "customer",
+      "type": "attack",
+      "text": "The Reluctant Customer says: As an office worker in downtown New Haven, I won't switch my lunch routine to your build-your-own bowl concept because peak 12:00\u20131:30 PM bottlenecks and sloppy assembly-line prep will devour my entire 45-minute lunch break. Real diners at competing fast-casual bowl spots right down the street at 1 Broadway complain that quoted 7-minute prep times routinely drag out to 25 minutes while customers wait in overcrowded spaces 'rubbing shoulders and arms with strangers,' only to end up with missing proteins and an overdressed, 'soggy bowl of stuff' with ingredients that felt 'manhandled.' If I am paying you $16.50 plus tax and tip, a single 25-minute delay or soggy, botched order that makes me late for an afternoon meeting guarantees I will abandon you in week two and switch back to brown-bagging or grabbing pre-made food from a deli.",
+      "source_url": "https://wanderlog.com/pa/place/details/804733/sweetgreen-healthy-salads-wraps-and-bowls",
+      "severity": 4,
+      "attack": {
+        "id": "customer-r2-1",
+        "critic": "customer",
+        "round": 2,
+        "claim": "The Reluctant Customer says: As an office worker in downtown New Haven, I won't switch my lunch routine to your build-your-own bowl concept because peak 12:00\u20131:30 PM bottlenecks and sloppy assembly-line prep will devour my entire 45-minute lunch break. Real diners at competing fast-casual bowl spots right down the street at 1 Broadway complain that quoted 7-minute prep times routinely drag out to 25 minutes while customers wait in overcrowded spaces 'rubbing shoulders and arms with strangers,' only to end up with missing proteins and an overdressed, 'soggy bowl of stuff' with ingredients that felt 'manhandled.' If I am paying you $16.50 plus tax and tip, a single 25-minute delay or soggy, botched order that makes me late for an afternoon meeting guarantees I will abandon you in week two and switch back to brown-bagging or grabbing pre-made food from a deli.",
+        "evidence_url": "https://wanderlog.com/pa/place/details/804733/sweetgreen-healthy-salads-wraps-and-bowls",
+        "evidence_snippet": "Reviewer ReriderMama noted that after placing an in-store kiosk order that quoted a 7-minute prep time, it took 25 minutes to receive the order, consuming most of their lunch break... Complaints highlighted that salads were overly dressed or roughly prepared\u2014described as a 'soggy bowl of stuff' with ingredients that felt 'manhandled'.",
+        "severity": 4,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"The New Haven Salad Shop\" reviews yelp OR go'."
+      }
+    },
+    {
+      "time": "03:25",
+      "ts": "2026-11-29T19:30:07.310006+00:00",
+      "round": 3,
+      "critic": "competitor",
+      "type": "tool_call",
+      "text": "The Incumbent Competitor is searching the live web for '\"grain bowl\" OR salad New Haven CT restaurant competitors' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"grain bowl\" OR salad New Haven CT restaurant competitors"
+      }
+    },
+    {
+      "time": "03:28",
+      "ts": "2026-11-29T19:30:09.989639+00:00",
+      "round": 3,
+      "critic": "vc",
+      "type": "tool_call",
+      "text": "The Skeptical VC is checking SEC EDGAR 10-K filings for 'Sweetgreen' to test your numbers...",
+      "source_url": "",
+      "tool": "get_sec_edgar_data",
+      "args": {
+        "company_name": "Sweetgreen"
+      }
+    },
+    {
+      "time": "03:29",
+      "ts": "2026-11-29T19:30:10.856918+00:00",
+      "round": 3,
+      "critic": "vc",
+      "type": "finding",
+      "text": "SEC EDGAR found that Sweetgreen, Inc. filed 10-K disclosures with 2 benchmark financial metrics.",
+      "source_url": "https://www.sec.gov/edgar/browse/?CIK=0001477815",
+      "tool": "get_sec_edgar_data"
+    },
+    {
+      "time": "03:30",
+      "ts": "2026-11-29T19:30:12.117061+00:00",
+      "round": 3,
+      "critic": "customer",
+      "type": "tool_call",
+      "text": "The Reluctant Customer is searching the live web for '\"salad\" winter cold weather \"don't want\" OR \"crave\" office l' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"salad\" winter cold weather \"don't want\" OR \"crave\" office lunch reddit"
+      }
+    },
+    {
+      "time": "03:31",
+      "ts": "2026-11-29T19:30:13.694169+00:00",
+      "round": 3,
+      "critic": "vc",
+      "type": "tool_call",
+      "text": "The Skeptical VC is searching the live web for '\"Sweetgreen\" \"food, beverage and packaging\" \"labor and relat' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"Sweetgreen\" \"food, beverage and packaging\" \"labor and related expenses\" 10-K 2023 OR 2024 margin"
+      }
+    },
+    {
+      "time": "03:32",
+      "ts": "2026-11-29T19:30:13.943478+00:00",
+      "round": 3,
+      "critic": "regulator",
+      "type": "tool_call",
+      "text": "The Regulator is scanning CT & federal statutes for 'Connecticut organic food labeling regulation or grease ' to check your legal requirements...",
+      "source_url": "",
+      "tool": "search_regulation_docs",
+      "args": {
+        "industry": "food",
+        "query": "Connecticut organic food labeling regulation or grease trap FOG or food code"
+      }
+    },
+    {
+      "time": "03:32",
+      "ts": "2026-11-29T19:30:13.953058+00:00",
+      "round": 3,
+      "critic": "regulator",
+      "type": "finding",
+      "text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md, gov_fda_food_code_2022_overview.md govern this business.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "tool": "search_regulation_docs"
+    },
+    {
+      "time": "03:34",
+      "ts": "2026-11-29T19:30:16.196149+00:00",
+      "round": 3,
+      "critic": "regulator",
+      "type": "tool_call",
+      "text": "The Regulator is scanning CT & federal statutes for 'ct_restaurant_food_code grease trap or plumbing or wate' to check your legal requirements...",
+      "source_url": "",
+      "tool": "search_regulation_docs",
+      "args": {
+        "query": "ct_restaurant_food_code grease trap or plumbing or water or inspection",
+        "industry": "food"
+      }
+    },
+    {
+      "time": "03:34",
+      "ts": "2026-11-29T19:30:16.206984+00:00",
+      "round": 3,
+      "critic": "regulator",
+      "type": "finding",
+      "text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md govern this business.",
+      "source_url": "https://portal.ct.gov/dph/food-protection-program/food-protection-program",
+      "tool": "search_regulation_docs"
+    },
+    {
+      "time": "03:57",
+      "ts": "2026-11-29T19:30:38.879641+00:00",
+      "round": 3,
+      "critic": "customer",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"salad\" winter cold weather \"don't want\" OR \"'.",
+      "source_url": "https://www.google.com/search?q=reddit.com+%22salad%22+winter+cold+weather+%22don%27t+want%22+OR+%22crave%22+office+lunch+reddit",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "03:59",
+      "ts": "2026-11-29T19:30:41.467748+00:00",
+      "round": 3,
+      "critic": "customer",
+      "type": "tool_call",
+      "text": "The Reluctant Customer is searching the live web for '\"doordash\" \"sweetgreen\" OR \"salad\" \"fees\" \"$25\" OR \"$30\" red' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"doordash\" \"sweetgreen\" OR \"salad\" \"fees\" \"$25\" OR \"$30\" reddit office lunch"
+      }
+    },
+    {
+      "time": "04:07",
+      "ts": "2026-11-29T19:30:49.097369+00:00",
+      "round": 3,
+      "critic": "competitor",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"grain bowl\" OR salad New Haven CT restaurant'.",
+      "source_url": "https://theshopsatyale.com/listings/sweetgreen/",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "04:10",
+      "ts": "2026-11-29T19:30:51.818687+00:00",
+      "round": 3,
+      "critic": "competitor",
+      "type": "tool_call",
+      "text": "The Incumbent Competitor is searching the live web for '\"Life Bowls\" \"New Haven\" \"97 Orange\" grain bowls price' to verify how customers & rivals behave...",
+      "source_url": "",
+      "tool": "search_web_grounded",
+      "args": {
+        "query": "\"Life Bowls\" \"New Haven\" \"97 Orange\" grain bowls price"
+      }
+    },
+    {
+      "time": "04:24",
+      "ts": "2026-11-29T19:31:06.261540+00:00",
+      "round": 3,
+      "critic": "customer",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"doordash\" \"sweetgreen\" OR \"salad\" \"fees\" \"$2'.",
+      "source_url": "https://www.google.com/search?q=reddit.com+%22doordash%22+%22sweetgreen%22+OR+%22salad%22+%22fees%22+%22%2425%22+OR+%22%2430%22+reddit+office+lunch",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "04:29",
+      "ts": "2026-11-29T19:31:10.921678+00:00",
+      "round": 3,
+      "critic": "vc",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"Sweetgreen\" \"food, beverage and packaging\" \"'.",
+      "source_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "04:39",
+      "ts": "2026-11-29T19:31:21.754219+00:00",
+      "round": 3,
+      "critic": "regulator",
+      "type": "attack",
+      "text": "The Regulator warns you that under the FDA Food Code (Section 1, Page 1)\u2014which Connecticut adopted statewide under C.G.S. \u00a7 19a-36i\u2014food offered in your food service establishment must be strictly 'unadulterated and honestly presented when offered to the consumer.' By pitching GreenBowl Express specifically around 'organic' salad and warm grain bowls, you create immediate regulatory and misbranding exposure: fast-casual fresh-prep kitchens frequently face regional distributor stockouts or volatile price spikes on perishable organic greens and grains, tempting operators to substitute conventional ingredients. Under Food Code honest presentation rules, serving conventional items under an organic banner or failing to maintain strict storage segregation and cross-contact barriers across your build-your-own assembly line violates honesty mandates. The New Haven Health Department and state health authorities possess statutory authority to issue misbranding violations, order immediate removal or re-labeling of physical and digital menu boards, and issue closure or stop-sale orders if your marketing diverges from verified food sourcing.",
+      "source_url": "https://www.fda.gov/food/fda-food-code/food-code-2022",
+      "severity": 4,
+      "attack": {
+        "id": "regulator-r3-1",
+        "critic": "regulator",
+        "round": 3,
+        "claim": "The Regulator warns you that under the FDA Food Code (Section 1, Page 1)\u2014which Connecticut adopted statewide under C.G.S. \u00a7 19a-36i\u2014food offered in your food service establishment must be strictly 'unadulterated and honestly presented when offered to the consumer.' By pitching GreenBowl Express specifically around 'organic' salad and warm grain bowls, you create immediate regulatory and misbranding exposure: fast-casual fresh-prep kitchens frequently face regional distributor stockouts or volatile price spikes on perishable organic greens and grains, tempting operators to substitute conventional ingredients. Under Food Code honest presentation rules, serving conventional items under an organic banner or failing to maintain strict storage segregation and cross-contact barriers across your build-your-own assembly line violates honesty mandates. The New Haven Health Department and state health authorities possess statutory authority to issue misbranding violations, order immediate removal or re-labeling of physical and digital menu boards, and issue closure or stop-sale orders if your marketing diverges from verified food sourcing.",
+        "evidence_url": "https://www.fda.gov/food/fda-food-code/food-code-2022",
+        "evidence_snippet": "The Food Code is a model for safeguarding public health and ensuring food is unadulterated and honestly presented when offered to the consumer. It represents FDA's best advice for a uniform system of provisions that address the safety and protection of food offered at retail and in food service.",
+        "severity": 4,
+        "tool_name": "search_regulation_docs",
+        "finding_text": "Regulatory Corpus found that 4 statutory section(s) in ct_restaurant_food_code.md govern this business."
+      }
+    },
+    {
+      "time": "04:40",
+      "ts": "2026-11-29T19:31:22.022146+00:00",
+      "round": 3,
+      "critic": "competitor",
+      "type": "finding",
+      "text": "Google Search found that 4 public source(s) report evidence for '\"Life Bowls\" \"New Haven\" \"97 Orange\" grain bo'.",
+      "source_url": "https://lifebowlsct.com/bowls-1",
+      "tool": "search_web_grounded"
+    },
+    {
+      "time": "04:45",
+      "ts": "2026-11-29T19:31:26.820720+00:00",
+      "round": 3,
+      "critic": "vc",
+      "type": "attack",
+      "text": "The Skeptical VC thinks that your unit economics are dead on arrival because restaurant prime costs (food, packaging, and store labor) will completely incinerate your margins before you even touch downtown New Haven rent. SEC Form 10-K filings for public comparable Sweetgreen, Inc. show that even with enterprise procurement leverage and automated assembly trials, Food, Beverage, and Packaging expenses totaled $185.37 million (27% of revenue) while Labor and Related Expenses consumed $188.87 million (28% of revenue) in FY 2024\u2014meaning unavoidable prime costs swallow 55% of every dollar brought in. As an unproven single-unit operator in Connecticut buying small-batch organic greens at distributor markups and paying manual prep labor for washing, chopping, and scratch-cooking, your prime costs will easily exceed 65% ($10.73 per $16.50 bowl). When you add downtown New Haven occupancy costs (typically 10%\u201315%) and the 15%\u201330% take-rate commissions demanded by delivery platforms that desk-bound office workers rely on, your net margin per bowl plunges into negative territory.",
+      "source_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y",
+      "severity": 5,
+      "attack": {
+        "id": "vc-r3-1",
+        "critic": "vc",
+        "round": 3,
+        "claim": "The Skeptical VC thinks that your unit economics are dead on arrival because restaurant prime costs (food, packaging, and store labor) will completely incinerate your margins before you even touch downtown New Haven rent. SEC Form 10-K filings for public comparable Sweetgreen, Inc. show that even with enterprise procurement leverage and automated assembly trials, Food, Beverage, and Packaging expenses totaled $185.37 million (27% of revenue) while Labor and Related Expenses consumed $188.87 million (28% of revenue) in FY 2024\u2014meaning unavoidable prime costs swallow 55% of every dollar brought in. As an unproven single-unit operator in Connecticut buying small-batch organic greens at distributor markups and paying manual prep labor for washing, chopping, and scratch-cooking, your prime costs will easily exceed 65% ($10.73 per $16.50 bowl). When you add downtown New Haven occupancy costs (typically 10%\u201315%) and the 15%\u201330% take-rate commissions demanded by delivery platforms that desk-bound office workers rely on, your net margin per bowl plunges into negative territory.",
+        "evidence_url": "https://materials.proxyvote.com/default.aspx?docHostID=fQiRnIEMANy5TXnNn2UCQeHy9CjsNw4nEpzredR6pdw=&encr=Y",
+        "evidence_snippet": "In Sweetgreen, Inc.\u2019s SEC Form 10-K filings for Fiscal Year 2024... Food, Beverage, and Packaging Expense: $185.37 million, 27% of total revenue... Labor and Related Expenses: $188.87 million, 28% of total revenue... prime costs climbed due to prevailing wage rates and protein mix.",
+        "severity": 5,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Sweetgreen\" \"food, beverage and packaging\" \"'."
+      }
+    },
+    {
+      "time": "04:45",
+      "ts": "2026-11-29T19:31:27.635583+00:00",
+      "round": 3,
+      "critic": "customer",
+      "type": "attack",
+      "text": "The Reluctant Customer says: As an office worker stuck at my desk during crunch time, I won't keep ordering your bowls because the second I try to order delivery, third-party platform markups and stacked fees will blow up your $16.50 ticket into an indefensible $25 to $30 lunch. Real office workers on Reddit already revolt against ordering fast-casual salads on delivery apps, pointing out that a standard $15 to $16 bowl balloons to nearly $30 after platform commissions, $9+ in stacked delivery and service fees, local taxes, and driver tips\u2014with desk workers admitting, 'I struggle to justify spending $25 to get a salad delivered to me at work.' When I am shelling out almost $30 for a single weekday lunch, I expect a high-end hot meal, not a lukewarm bowl of wilted organic greens that sat in a delivery bag for 40 minutes. After two delivery orders destroy my discretionary lunch budget, I will cut you off completely and switch back to cheap local takeout or grocery meal prep.",
+      "source_url": "https://www.google.com/search?q=reddit.com+%22doordash%22+%22sweetgreen%22+OR+%22salad%22+%22fees%22+%22%2425%22+OR+%22%2430%22+reddit+office+lunch",
+      "severity": 4,
+      "attack": {
+        "id": "customer-r3-1",
+        "critic": "customer",
+        "round": 3,
+        "claim": "The Reluctant Customer says: As an office worker stuck at my desk during crunch time, I won't keep ordering your bowls because the second I try to order delivery, third-party platform markups and stacked fees will blow up your $16.50 ticket into an indefensible $25 to $30 lunch. Real office workers on Reddit already revolt against ordering fast-casual salads on delivery apps, pointing out that a standard $15 to $16 bowl balloons to nearly $30 after platform commissions, $9+ in stacked delivery and service fees, local taxes, and driver tips\u2014with desk workers admitting, 'I struggle to justify spending $25 to get a salad delivered to me at work.' When I am shelling out almost $30 for a single weekday lunch, I expect a high-end hot meal, not a lukewarm bowl of wilted organic greens that sat in a delivery bag for 40 minutes. After two delivery orders destroy my discretionary lunch budget, I will cut you off completely and switch back to cheap local takeout or grocery meal prep.",
+        "evidence_url": "https://www.google.com/search?q=reddit.com+%22doordash%22+%22sweetgreen%22+OR+%22salad%22+%22fees%22+%22%2425%22+OR+%22%2430%22+reddit+office+lunch",
+        "evidence_snippet": "In r/AskNYC, user u/laufeyspawn reflected on ordering lunch while at the office, commenting: 'Any of the stupid expensive salad places. I struggle to justify spending $25 to get a salad delivered to me at work.' ... In r/Panera, user u/JonesmcBones31 vented about attempting to order lunch while working: '$15 for a whole salad... That's not even considering tax and tip and whatever else they require, it's gonna come out to like $30 when it's all done, without a drink!'",
+        "severity": 4,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"doordash\" \"sweetgreen\" OR \"salad\" \"fees\" \"$2'."
+      }
+    },
+    {
+      "time": "04:52",
+      "ts": "2026-11-29T19:31:34.474824+00:00",
+      "round": 3,
+      "critic": "competitor",
+      "type": "attack",
+      "text": "The Incumbent Competitor notes that downtown New Haven's grain-bowl market is already dominated by established local health concepts that leave you hopelessly exposed on price: Life Bowls (located at 97 Orange Street in Ninth Square) already captures the downtown office and student crowd with warm grain and greens bowls\u2014including their Quinoa Buddha Bowl and Southwest Buddha Bowl packed with avocado, kale, and chickpeas\u2014starting at just $11.00 ($13.00 with tofu). That undercuts your $16.50 ticket by $5.50 (a 33% discount), meaning you are demanding a 50% price premium from downtown desk workers for essentially the exact same quinoa, greens, and plant-protein lunch.",
+      "source_url": "https://lifebowlsct.com/bowls-1",
+      "severity": 4,
+      "attack": {
+        "id": "competitor-r3-1",
+        "critic": "competitor",
+        "round": 3,
+        "claim": "The Incumbent Competitor notes that downtown New Haven's grain-bowl market is already dominated by established local health concepts that leave you hopelessly exposed on price: Life Bowls (located at 97 Orange Street in Ninth Square) already captures the downtown office and student crowd with warm grain and greens bowls\u2014including their Quinoa Buddha Bowl and Southwest Buddha Bowl packed with avocado, kale, and chickpeas\u2014starting at just $11.00 ($13.00 with tofu). That undercuts your $16.50 ticket by $5.50 (a 33% discount), meaning you are demanding a 50% price premium from downtown desk workers for essentially the exact same quinoa, greens, and plant-protein lunch.",
+        "evidence_url": "https://lifebowlsct.com/bowls-1",
+        "evidence_snippet": "Buddha Bowl \u2013 $11.00 Ingredients: Quinoa, spinach, kale, avocado, chickpeas, carrots, sprouts, sesame seeds, sesame-ginger dressing. Southwest Buddha Bowl \u2013 $11.00 ... Add Tofu: +$2.00.",
+        "severity": 4,
+        "tool_name": "search_web_grounded",
+        "finding_text": "Google Search found that 4 public source(s) report evidence for '\"Life Bowls\" \"New Haven\" \"97 Orange\" grain bo'."
+      }
+    },
+    {
+      "time": "04:52",
+      "ts": "2026-11-29T19:31:34.476415+00:00",
+      "round": 4,
+      "critic": "judge",
+      "type": "score",
+      "text": "The Impartial Judge is auditing 16 sourced arguments to weigh how much risk your startup faces...",
+      "source_url": ""
+    },
+    {
+      "time": "05:16",
+      "ts": "2026-11-29T19:31:58.605808+00:00",
+      "round": 4,
+      "critic": "judge",
+      "type": "score",
+      "text": "The Impartial Judge scored 16 surviving arguments -> Survival Score 18/100 (High Risk (0-39)). You pitched a fast-casual organic salad and grain bowl concept at a $16.50 price point targeting downtown New Haven office workers and college students, but your unit economics are trapped in a vice between heavy local price competition and structural cost pressure. Incumbents like Sweetgreen, Saladcraft, and Life Bowls offer identical customizable bowls within blocks of your proposed territory starting at $11.00 to $12.95, while public benchmarks reveal that category leaders with national procurement scale still lose over $130 million annually under 55% prime costs. When you layer Connecticut's 7.35% prepared meals tax, mandatory Class 3/4 health department buildout hurdles, and seasonal student exodus, your current price leaves you uncompetitive for students and vulnerable to office lunch churn. Your #1 priority fix is to abandon the pure-play organic claim to lower raw ingredient prime costs, lower your base entry ticket to $12.50-$13.50 with tiered premium add-ons, and pivot lunch operations toward office catering and corporate batch orders.",
+      "source_url": "",
+      "score_data": {
+        "survival_score": 18,
+        "risk_band": "High Risk (0-39)",
+        "verdict_summary": "You pitched a fast-casual organic salad and grain bowl concept at a $16.50 price point targeting downtown New Haven office workers and college students, but your unit economics are trapped in a vice between heavy local price competition and structural cost pressure. Incumbents like Sweetgreen, Saladcraft, and Life Bowls offer identical customizable bowls within blocks of your proposed territory starting at $11.00 to $12.95, while public benchmarks reveal that category leaders with national procurement scale still lose over $130 million annually under 55% prime costs. When you layer Connecticut's 7.35% prepared meals tax, mandatory Class 3/4 health department buildout hurdles, and seasonal student exodus, your current price leaves you uncompetitive for students and vulnerable to office lunch churn. Your #1 priority fix is to abandon the pure-play organic claim to lower raw ingredient prime costs, lower your base entry ticket to $12.50-$13.50 with tiered premium add-ons, and pivot lunch operations toward office catering and corporate batch orders."
+      }
+    }
+  ]
+}

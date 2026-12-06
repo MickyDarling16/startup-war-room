@@ -1,0 +1,16 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets (NEVER commit API keys to GitHub!)
+.env
+*.env
+.streamlit/secrets.toml
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/

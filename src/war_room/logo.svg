@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#d4f34a" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b0d13" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plateCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="plateLime" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4f34a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#d4f34a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="plateRose" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="platePurple" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.82"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Squircle Container -->
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#0b0d13" stroke="#252b3d" stroke-width="2"/>
+  <circle cx="60" cy="60" r="50" fill="url(#bgGlow)"/>
+
+  <!-- Subtle Horizon Wave Line (inspired by DesignInspo.png) -->
+  <path d="M 12 64 Q 38 72, 60 60 T 108 54" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.2" fill="none"/>
+
+  <!-- 4 Converging Translucent Shield Plates (The 4 Critics) -->
+  <polygon points="18,26 40,36 40,84 18,94" fill="url(#plateCyan)" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.2"/>
+  <polygon points="34,20 53,33 53,87 34,100" fill="url(#plateLime)" stroke="#d4f34a" stroke-opacity="0.85" stroke-width="1.4"/>
+  <polygon points="102,26 80,36 80,84 102,94" fill="url(#platePurple)" stroke="#a855f7" stroke-opacity="0.65" stroke-width="1.2"/>
+  <polygon points="86,20 67,33 67,87 86,100" fill="url(#plateRose)" stroke="#fb7185" stroke-opacity="0.85" stroke-width="1.4"/>
+
+  <!-- Central Judge Prism Core -->
+  <polygon points="60,26 65,60 60,94 55,60" fill="#ffffff" fill-opacity="0.92"/>
+  <circle cx="60" cy="60" r="3.5" fill="#d4f34a"/>
+</svg>

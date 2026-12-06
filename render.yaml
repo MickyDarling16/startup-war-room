@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: startup-war-room
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CENSUS_API_KEY
+        sync: false

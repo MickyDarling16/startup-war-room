@@ -1,0 +1,24 @@
+# Regulation Sources (Task 06 & Hardened .gov Corpus)
+
+Official `.gov` regulations and statutory guides organized by demo industry, verified against HTTP errors, soft-404 pages, bot challenges, and keyword relevance.
+
+| Industry Folder | File | Retrieval Method | Official `.gov` URL | Summary |
+| :--- | :--- | :--- | :--- | :--- |
+| `restaurants/` | `gov_ct_dph_food_protection_program.md` | Targeted .gov Statute | https://www.cga.ct.gov/current/pub/chap_368a.htm | Connecticut statutory authority adopting the FDA Food Code, Class 1-4 food establishment inspections, Certified Food Protection Managers, and local health enforcement. |
+| `restaurants/` | `gov_ct_drs_business_and_meals_tax.md` | Targeted .gov Statute | https://www.cga.ct.gov/current/pub/chap_219.htm | Connecticut statutory rules requiring seller's tax permits, 6.35% base sales tax plus 1% prepared meals and beverages tax (7.35% total), and filing penalties. |
+| `restaurants/` | `gov_fda_food_code_2022_overview.md` | Targeted .gov Page | https://www.fda.gov/food/fda-food-code/food-code-2022 | Federal FDA Food Code baseline for cold/hot TCS holding temperatures, Person-in-Charge certification, and major food allergen disclosures. |
+| `restaurants/` | `ecfr_29_cfr_570_youth_kitchen_safety.md` | Official eCFR API | https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C | Federal Child Labor regulations governing teen workers, permissible kitchen duties, and prohibited bakery/meat-slicer/power machinery operation. |
+| `fitness/` | `gov_ct_cga_health_club_act_ch420.md` | Targeted .gov Statute | https://www.cga.ct.gov/current/pub/chap_420.htm | Full statutory text of the CT Health Club Act covering DCP licensing, 3-day cancellation rights, pre-sale escrow, AED mandates, and the Guaranty Fund. |
+| `fitness/` | `ecfr_29_cfr_1910_95_noise_exposure.md` | Official eCFR API | https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-G/section-1910.95 | Federal OSHA permissible noise exposure limits (85 dBA action level / 90 dBA PEL) relevant to studios hosting loud live-DJ indoor cycling classes. |
+| `fitness/` | `ecfr_28_cfr_36_ada_accessibility.md` | Official eCFR API | https://www.ecfr.gov/current/title-28/chapter-I/part-36/subpart-C | Federal Americans with Disabilities Act nondiscrimination rules requiring accessible routes, locker rooms, and equal participation in fitness studios. |
+| `fitness/` | `gov_sba_apply_licenses_permits.md` | Targeted .gov Page | https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits | U.S. Small Business Administration checklist for federal, state, and municipal operating permits, zoning approvals, and tax registrations. |
+| `mealkits/` | `ecfr_16_cfr_425_negative_option_rule.md` | Official eCFR API | https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-425 | Federal Trade Commission rules governing prenotification negative option plans, clear pre-billing disclosures, and cancellation protections. |
+| `mealkits/` | `gov_ct_cga_automatic_renewal_ch743.md` | Targeted .gov Statute | https://www.cga.ct.gov/current/pub/chap_743.htm | Connecticut statutory disclosure and cancellation obligations for consumer contracts containing automatic renewal clauses (C.G.S. § 42-126b). |
+| `mealkits/` | `ecfr_21_cfr_1_fsma_sanitary_transport.md` | Official eCFR API | https://www.ecfr.gov/current/title-21/chapter-I/subchapter-A/part-1/subpart-O | Federal FDA Food Safety Modernization Act temperature-control, sanitation, and carrier recordkeeping rules for perishable food transit. |
+| `mealkits/` | `ecfr_7_cfr_205_100_usda_organic.md` | Official eCFR API | https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-B/section-205.100 | Federal USDA National Organic Program mandate requiring handler certification before repacking, portioning, or selling products labeled organic. |
+| `mealkits/` | `gov_fda_falcpa_allergen_labeling.md` | Targeted .gov Page | https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/food-allergen-labeling-and-consumer-protection-act-2004-falcpa | Federal FDA statutory labeling rules requiring plain-English disclosure of all 9 major food allergens (including sesame) on packaged foods. |
+
+### Curated Core Compliance Guides
+- `ct_restaurant_food_code.md` — Concise CT Food Code Class 1-4, CFPM, Plan Review & allergen quick reference (`https://portal.ct.gov/dph/food-protection-program/food-protection-program`).
+- `ct_fitness_studio_regulations.md` — Concise CT Health Club Act, 3-day cancel, Guaranty Fund & Hanks waiver quick reference (`https://www.cga.ct.gov/current/pub/chap_420.htm`).
+- `subscription_mealkit_regulations.md` — Concise FTC ROSCA, Negative Option, FSMA & CT Commissary quick reference (`https://www.law.cornell.edu/uscode/text/15/8403`).
