@@ -73,11 +73,11 @@ pip install -r ./requirements.txt
 
 Live Mode requires both a free **Google Gemini API key** ([Google AI Studio](https://aistudio.google.com/apikey)) and a free **U.S. Census API key** ([Census Key Signup](https://api.census.gov/data/key_signup.html)):
 
-- **Option 1 — Enter directly in the app (Best when hosted online on Render/Railway):**
+- **Option 1 — Enter directly in the app (Best when hosted online on Render):**
   Switch the top-right toggle to **`⚡ Live API`**, click **`🔑 API Keys`** at the top left, paste **both** your `GEMINI_API_KEY` and `CENSUS_API_KEY` (both fields are required—all or nothing), and click **`✓ Save Keys`**. Keys stay only in your browser tab (`sessionStorage`) and are never saved on the server.
 - **Option 2 — Save locally in `./.env` (or in your host's Environment Variables):**
   1. Get your free Gemini key at [Google AI Studio](https://aistudio.google.com/apikey) and your free Census key at [api.census.gov](https://api.census.gov/data/key_signup.html).
-  2. Create (or open) a file named `./.env` in the root of this `startup-war-room` folder.
+  2. Copy `./.env.example` to `./.env` (or create a new `./.env` file) in the root of this `startup-war-room` folder.
   3. Add both keys on their own lines (no quotes or extra spaces):
      ```env
      GEMINI_API_KEY=your_gemini_key_here
@@ -159,11 +159,11 @@ In **`⚡ Live API`** mode, challenge critics with operational fixes or pivots a
 startup-war-room/
 ├── README.md                      # This teammate guide
 ├── app.py                         # Main Python SSE web server (binds 0.0.0.0:$PORT in cloud)
-├── Procfile                       # Railway / Procfile start command (`web: python app.py`)
 ├── render.yaml                    # Render Blueprint (build + start + /api/health)
-├── requirements.txt               # Python dependencies for Render / Railway
+├── requirements.txt               # Python dependencies for Render / pip
 ├── pyproject.toml                 # uv Python project configuration
-├── .gitignore                     # Keeps .env and .venv/ out of Git
+├── .env.example                   # Template for GEMINI_API_KEY & CENSUS_API_KEY
+├── .gitignore                     # Keeps .env, .venv/, and local logs out of Git
 ├── src/
 │   └── war_room/
 │       ├── __init__.py
@@ -174,10 +174,10 @@ startup-war-room/
 ├── data/
 │   └── regulations/               # Local CT & federal statutory guides (.md)
 ├── tests/
-│   ├── vc_run_*.json              # Task 08 VC critic test runs
-│   └── war_room_report_*.json     # Verified cached demo reports (PrepBox, PulseCycle, GreenBowl)
-├── notebooks/                     # Class notebooks (Tasks 05, 08, 11, 12)
-└── docs/                          # README screenshots
+│   ├── task_12_pipeline/          # Pipeline benchmark reports
+│   └── web_app/                   # Verified cached demo reports (PrepBox, PulseCycle, GreenBowl)
+└── docs/
+    └── screenshots/               # Walkthrough screenshots for README
 ```
 
 ---
@@ -196,15 +196,9 @@ startup-war-room/
 ### Deploy on Render (Free Tier)
 
 1. Push `startup-war-room/` to a GitHub repository.
-2. In Render, click **New → Blueprint** (uses `./render.yaml` automatically) or **New → Web Service** and connect your GitHub repo:
+2. In Render, click **New + → Blueprint** (uses `./render.yaml` automatically) or **New + → Web Service** and connect your GitHub repo:
    - **Build Command:** `pip install -r requirements.txt`
    - **Start Command:** `python app.py`
    - **Health Check Path:** `/api/health`
 3. *(Optional)* Under **Environment → Environment Variables**, add `GEMINI_API_KEY` and `CENSUS_API_KEY` if you want a server-wide default key — or leave them blank and let each visitor enter their own key in the **`🔑 API Keys`** dialog inside the app.
 4. Deploy — Render sets `PORT` automatically and serves the UI with live SSE streaming.
-
-### Deploy on Railway
-
-1. Push `startup-war-room/` to GitHub and click **New Project → Deploy from GitHub repo** in Railway.
-2. Railway detects `./Procfile` (`web: python app.py`) and `./requirements.txt` automatically.
-3. *(Optional)* Add `GEMINI_API_KEY` and `CENSUS_API_KEY` in the **Variables** tab (or let users input keys directly in **`🔑 API Keys`**), then generate a public domain under **Settings → Networking**.
