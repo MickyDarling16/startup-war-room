@@ -177,7 +177,7 @@ startup-war-room/
 │   ├── vc_run_*.json              # Task 08 VC critic test runs
 │   └── war_room_report_*.json     # Verified cached demo reports (PrepBox, PulseCycle, GreenBowl)
 ├── notebooks/                     # Class notebooks (Tasks 05, 08, 11, 12)
-└── docs/                          # Critic design spec & UI design inspiration images
+└── docs/                          # README screenshots
 ```
 
 ---

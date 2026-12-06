@@ -14,3 +14,7 @@ __pycache__/
 Thumbs.db
 .vscode/
 .ipynb_checkpoints/
+
+# Internal design notes (not needed in GitHub repo)
+docs/Critic designs.docx
+docs/DesignGuidelines/
