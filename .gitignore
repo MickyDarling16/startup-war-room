@@ -18,3 +18,12 @@ Thumbs.db
 # Internal design notes (not needed in GitHub repo)
 docs/Critic designs.docx
 docs/DesignGuidelines/
+
+# Unreferenced notebooks, old test logs, and unused Railway files
+notebooks/
+tests/task_08_vc/
+tests/web_app/web_app_live_*.json
+data/regulations/fetch_regulations.py
+data/regulations/Regulation sources.md
+railway.json
+Procfile
